@@ -1,0 +1,825 @@
+{
+  "leader": "     cam0 22        450 ",
+  "controlfields": [
+    {
+      "tag": "001",
+      "value": "002486091"
+    },
+    {
+      "tag": "002",
+      "value": "4,5,6,12,15,16,18,24,27,29,30,35,36,45,49,50,57,60,63,67,68,75,80,82,102,412,431"
+    },
+    {
+      "tag": "003",
+      "value": "https://www.sudoc.fr/002486091"
+    },
+    {
+      "tag": "004",
+      "value": "19911212"
+    },
+    {
+      "tag": "005",
+      "value": "20260709080806.000"
+    },
+    {
+      "tag": "006",
+      "value": "9999"
+    },
+    {
+      "tag": "007",
+      "value": "384212101"
+    },
+    {
+      "tag": "008",
+      "value": "Aax3"
+    }
+  ],
+  "datafields": [
+    {
+      "tag": "010",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "2-86656-086-8"
+        },
+        {
+          "code": "b",
+          "value": "br."
+        },
+        {
+          "code": "d",
+          "value": "89 FRF"
+        }
+      ]
+    },
+    {
+      "tag": "010",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "2-86656-124-4"
+        },
+        {
+          "code": "d",
+          "value": "98 FRF"
+        }
+      ]
+    },
+    {
+      "tag": "033",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "http://catalogue.bnf.fr/ark:/12148/cb35485309j"
+        },
+        {
+          "code": "2",
+          "value": "BNF"
+        },
+        {
+          "code": "d",
+          "value": "20180530"
+        }
+      ]
+    },
+    {
+      "tag": "034",
+      "ind1": " ",
+      "ind2": " ",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "OCoLC"
+        },
+        {
+          "code": "0",
+          "value": "463692615"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": " ",
+      "ind2": " ",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "028946650"
+        },
+        {
+          "code": "9",
+          "value": "sudoc"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": " ",
+      "ind2": " ",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "097932426"
+        },
+        {
+          "code": "9",
+          "value": "sudoc"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "sib0422047"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "ocm36638981"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "art21600261"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "frBN013616280"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FRBNF354853090000007"
+        },
+        {
+          "code": "z",
+          "value": "FRBNF35485309"
+        },
+        {
+          "code": "d",
+          "value": "20180530"
+        }
+      ]
+    },
+    {
+      "tag": "073",
+      "ind1": "#",
+      "ind2": "0",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "9782866560867"
+        }
+      ]
+    },
+    {
+      "tag": "073",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "9782866561246"
+        }
+      ]
+    },
+    {
+      "tag": "100",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "19911212d1991    m  y0frey50      ba"
+        },
+        {
+          "code": "Y",
+          "value": "0#"
+        },
+        {
+          "code": "A",
+          "value": "1991"
+        }
+      ]
+    },
+    {
+      "tag": "101",
+      "ind1": "0",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "fre"
+        },
+        {
+          "code": "2",
+          "value": "639-2"
+        }
+      ]
+    },
+    {
+      "tag": "102",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        }
+      ]
+    },
+    {
+      "tag": "104",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "m"
+        },
+        {
+          "code": "b",
+          "value": "y"
+        },
+        {
+          "code": "c",
+          "value": "y"
+        },
+        {
+          "code": "d",
+          "value": "ba"
+        },
+        {
+          "code": "e",
+          "value": "0"
+        },
+        {
+          "code": "f",
+          "value": "fre"
+        }
+      ]
+    },
+    {
+      "tag": "105",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "a   z   000yd"
+        }
+      ]
+    },
+    {
+      "tag": "106",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "r"
+        }
+      ]
+    },
+    {
+      "tag": "181",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "c",
+          "value": "txt"
+        },
+        {
+          "code": "2",
+          "value": "rdacontent"
+        }
+      ]
+    },
+    {
+      "tag": "181",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z02"
+        },
+        {
+          "code": "c",
+          "value": "sti"
+        },
+        {
+          "code": "2",
+          "value": "rdacontent"
+        }
+      ]
+    },
+    {
+      "tag": "181",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "a",
+          "value": "i#"
+        },
+        {
+          "code": "b",
+          "value": "xxxe##"
+        }
+      ]
+    },
+    {
+      "tag": "181",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z02"
+        },
+        {
+          "code": "a",
+          "value": "b#"
+        },
+        {
+          "code": "b",
+          "value": "xb2e##"
+        }
+      ]
+    },
+    {
+      "tag": "182",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "6",
+          "value": "z02"
+        },
+        {
+          "code": "c",
+          "value": "n"
+        },
+        {
+          "code": "2",
+          "value": "rdamedia"
+        }
+      ]
+    },
+    {
+      "tag": "182",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "6",
+          "value": "z02"
+        },
+        {
+          "code": "a",
+          "value": "n"
+        }
+      ]
+    },
+    {
+      "tag": "183",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "6",
+          "value": "z02"
+        },
+        {
+          "code": "a",
+          "value": "nga"
+        },
+        {
+          "code": "2",
+          "value": "RDAfrCarrier"
+        }
+      ]
+    },
+    {
+      "tag": "200",
+      "ind1": "1",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "L'art moderne"
+        },
+        {
+          "code": "e",
+          "value": "MNAM-CCI, Centre George Pompidou"
+        },
+        {
+          "code": "f",
+          "value": "Christophe Domino"
+        },
+        {
+          "code": "g",
+          "value": "avec la collab. de Marie-Françoise Husson"
+        }
+      ]
+    },
+    {
+      "tag": "214",
+      "ind1": "#",
+      "ind2": "0",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Paris"
+        },
+        {
+          "code": "c",
+          "value": "Ed. Scala"
+        },
+        {
+          "code": "d",
+          "value": "1991"
+        }
+      ]
+    },
+    {
+      "tag": "215",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "1 volume (125 pages)"
+        },
+        {
+          "code": "c",
+          "value": "illustrations en noir et en couleurs, couverture illustrée en couleurs"
+        },
+        {
+          "code": "d",
+          "value": "21 cm"
+        }
+      ]
+    },
+    {
+      "tag": "225",
+      "ind1": "0",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Tableaux choisis"
+        },
+        {
+          "code": "x",
+          "value": "1147-467X"
+        }
+      ]
+    },
+    {
+      "tag": "300",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "MNAM = Musée national d'art moderne"
+        }
+      ]
+    },
+    {
+      "tag": "305",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Autres tirages : 1994, 1996, 1999, 2002"
+        }
+      ]
+    },
+    {
+      "tag": "330",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Parcours à travers quelques tableaux choisis pour témoigner des préoccupations des artistes de ce siècle : Matisse, Bocal de poissons rouges - Kandinsky, Avec l'arc noir - Klein, Monochrome bleu - Picasso, Femme assise dans un fauteuil - Russolo, Dynamisme d'une automobile - Mondrian, Composition II - Picabia, Tabac-rat - Pollock, Number 26A black and white - Dubuffet, Le voyageur sans boussole - Magritte, Le modèle rouge - Warhol, Dix Liz - Léger, Adieu New York."
+        }
+      ]
+    },
+    {
+      "tag": "410",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "0",
+          "value": "00156675X"
+        },
+        {
+          "code": "t",
+          "value": "Tableaux choisis (Paris)"
+        },
+        {
+          "code": "x",
+          "value": "1147-467X"
+        }
+      ]
+    },
+    {
+      "tag": "601",
+      "ind1": "0",
+      "ind2": "0",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "026394561"
+        },
+        {
+          "code": "a",
+          "value": "Musée national d'art moderne"
+        },
+        {
+          "code": "c",
+          "value": "Paris"
+        },
+        {
+          "code": "c",
+          "value": "1937-1993"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "606",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "029442885"
+        },
+        {
+          "code": "a",
+          "value": "Peinture"
+        },
+        {
+          "code": "y",
+          "value": "France"
+        },
+        {
+          "code": "z",
+          "value": "20e siècle"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "606",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "03287748X"
+        },
+        {
+          "code": "a",
+          "value": "Peinture moderne"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "675",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "75"
+        },
+        {
+          "code": "v",
+          "value": "Éd. 1967"
+        }
+      ]
+    },
+    {
+      "tag": "676",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "750"
+        }
+      ]
+    },
+    {
+      "tag": "700",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "027124657"
+        },
+        {
+          "code": "a",
+          "value": "Domino"
+        },
+        {
+          "code": "b",
+          "value": "Christophe"
+        },
+        {
+          "code": "f",
+          "value": "1958-...."
+        },
+        {
+          "code": "4",
+          "value": "070"
+        }
+      ]
+    },
+    {
+      "tag": "702",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "030880319"
+        },
+        {
+          "code": "a",
+          "value": "Husson"
+        },
+        {
+          "code": "b",
+          "value": "Marie-Françoise"
+        },
+        {
+          "code": "4",
+          "value": "205"
+        }
+      ]
+    },
+    {
+      "tag": "801",
+      "ind1": "#",
+      "ind2": "3",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "BN"
+        },
+        {
+          "code": "c",
+          "value": "19990129"
+        },
+        {
+          "code": "g",
+          "value": "AFNOR"
+        }
+      ]
+    },
+    {
+      "tag": "801",
+      "ind1": "#",
+      "ind2": "3",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "SF"
+        },
+        {
+          "code": "c",
+          "value": "19990209"
+        }
+      ]
+    },
+    {
+      "tag": "801",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "US"
+        },
+        {
+          "code": "b",
+          "value": "OCLC"
+        },
+        {
+          "code": "g",
+          "value": "AACR2"
+        }
+      ]
+    },
+    {
+      "tag": "801",
+      "ind1": "#",
+      "ind2": "2",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "AUROC"
+        }
+      ]
+    }
+  ],
+  "ppn": "002486091",
+  "deleted": false,
+  "familleDocument": "A",
+  "typeThese": null,
+  "titre": "L'art moderne",
+  "auteur": "Christophe Domino",
+  "isbn": "2-86656-086-8",
+  "ocn": null,
+  "dateModification": "09/07/2026",
+  "rcr": "384212101",
+  "typeDocument": "am"
+}

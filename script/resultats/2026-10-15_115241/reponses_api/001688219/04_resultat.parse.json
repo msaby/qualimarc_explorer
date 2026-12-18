@@ -1,0 +1,824 @@
+{
+  "leader": "     cam0 22        450 ",
+  "controlfields": [
+    {
+      "tag": "001",
+      "value": "001688219"
+    },
+    {
+      "tag": "002",
+      "value": "4,5,12,15,16,27,41,49,60,61,63,67,82,88,91,159"
+    },
+    {
+      "tag": "003",
+      "value": "https://www.sudoc.fr/001688219"
+    },
+    {
+      "tag": "004",
+      "value": "19901127"
+    },
+    {
+      "tag": "005",
+      "value": "20220222101926.000"
+    },
+    {
+      "tag": "006",
+      "value": "9999"
+    },
+    {
+      "tag": "007",
+      "value": "384212103"
+    },
+    {
+      "tag": "008",
+      "value": "Aax3"
+    }
+  ],
+  "datafields": [
+    {
+      "tag": "020",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "09104829"
+        }
+      ]
+    },
+    {
+      "tag": "021",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "DL 90-27676"
+        }
+      ]
+    },
+    {
+      "tag": "033",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "http://catalogue.bnf.fr/ark:/12148/cb35098499v"
+        },
+        {
+          "code": "2",
+          "value": "BNF"
+        },
+        {
+          "code": "d",
+          "value": "20180528"
+        }
+      ]
+    },
+    {
+      "tag": "034",
+      "ind1": " ",
+      "ind2": " ",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "OCoLC"
+        },
+        {
+          "code": "0",
+          "value": "462270305"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": " ",
+      "ind2": " ",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "00906706X"
+        },
+        {
+          "code": "9",
+          "value": "sudoc"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": " ",
+      "ind2": " ",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "022114068"
+        },
+        {
+          "code": "9",
+          "value": "sudoc"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "sib0331987"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "ocm23919243"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "z",
+          "value": "ocm25137596"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "frBN008527741"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FRBNF350984990000006"
+        },
+        {
+          "code": "z",
+          "value": "FRBNF35098499"
+        },
+        {
+          "code": "d",
+          "value": "20180528"
+        }
+      ]
+    },
+    {
+      "tag": "100",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "19901127d1990    k  y0frey50      ba"
+        },
+        {
+          "code": "Y",
+          "value": "0#"
+        },
+        {
+          "code": "A",
+          "value": "1990"
+        }
+      ]
+    },
+    {
+      "tag": "101",
+      "ind1": "0",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "fre"
+        },
+        {
+          "code": "2",
+          "value": "639-2"
+        }
+      ]
+    },
+    {
+      "tag": "102",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        }
+      ]
+    },
+    {
+      "tag": "104",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "k"
+        },
+        {
+          "code": "b",
+          "value": "y"
+        },
+        {
+          "code": "c",
+          "value": "y"
+        },
+        {
+          "code": "d",
+          "value": "ba"
+        },
+        {
+          "code": "e",
+          "value": "0"
+        },
+        {
+          "code": "f",
+          "value": "fre"
+        }
+      ]
+    },
+    {
+      "tag": "105",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "y   zz  100zy"
+        }
+      ]
+    },
+    {
+      "tag": "106",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "r"
+        }
+      ]
+    },
+    {
+      "tag": "181",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "c",
+          "value": "txt"
+        },
+        {
+          "code": "2",
+          "value": "rdacontent"
+        }
+      ]
+    },
+    {
+      "tag": "181",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "a",
+          "value": "i#"
+        },
+        {
+          "code": "b",
+          "value": "xxxe##"
+        }
+      ]
+    },
+    {
+      "tag": "182",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "c",
+          "value": "n"
+        },
+        {
+          "code": "2",
+          "value": "rdamedia"
+        }
+      ]
+    },
+    {
+      "tag": "182",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "a",
+          "value": "n"
+        }
+      ]
+    },
+    {
+      "tag": "183",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "a",
+          "value": "nga"
+        },
+        {
+          "code": "2",
+          "value": "RDAfrCarrier"
+        }
+      ]
+    },
+    {
+      "tag": "200",
+      "ind1": "1",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "La Réécriture"
+        },
+        {
+          "code": "e",
+          "value": "actes de l'Université d'été de Cerisy-La-Salle, 22-27 août 1988"
+        },
+        {
+          "code": "f",
+          "value": "[organisé par le] CEDITEL, Centre de recherche en didactique du texte et du livre"
+        },
+        {
+          "code": "g",
+          "value": "sous la dir. de Claudette Oriol-Boyer"
+        }
+      ]
+    },
+    {
+      "tag": "214",
+      "ind1": "#",
+      "ind2": "0",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Grenoble"
+        },
+        {
+          "code": "c",
+          "value": "CEDITEL"
+        },
+        {
+          "code": "d",
+          "value": "DL 1990"
+        }
+      ]
+    },
+    {
+      "tag": "215",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "1 vol. (219 p.)"
+        },
+        {
+          "code": "c",
+          "value": "couv. ill. en coul"
+        },
+        {
+          "code": "d",
+          "value": "21 cm"
+        }
+      ]
+    },
+    {
+      "tag": "359",
+      "ind1": "2",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "p",
+          "value": "P. 7"
+        },
+        {
+          "code": "b",
+          "value": "Présentation"
+        },
+        {
+          "code": "p",
+          "value": ". 9"
+        },
+        {
+          "code": "b",
+          "value": "Communications"
+        },
+        {
+          "code": "c",
+          "value": "La réécriture / Claudette Oriol-Boyer"
+        },
+        {
+          "code": "c",
+          "value": "Les brouillons d'élèves / Claudine Fabre"
+        },
+        {
+          "code": "c",
+          "value": "Perécritures / Bernard Magné"
+        },
+        {
+          "code": "c",
+          "value": "Jorge-Luis Borges ou le travail du texte / Michel Lafon"
+        },
+        {
+          "code": "c",
+          "value": "Relecture et réécriture de \"La Méprise\" / Jean Lahougue"
+        },
+        {
+          "code": "p",
+          "value": "P. 125"
+        },
+        {
+          "code": "b",
+          "value": "Ateliers"
+        },
+        {
+          "code": "c",
+          "value": "La manière deux / Daniel et Nicole Bilous"
+        },
+        {
+          "code": "c",
+          "value": "Grammaire et Variations / Nicole et Daniel Bilous"
+        },
+        {
+          "code": "c",
+          "value": "Les réécritures de Michel Tournier / Arlette Bouloumié"
+        },
+        {
+          "code": "c",
+          "value": "Atelier \"écrire en classe\" / Henri Lucas"
+        },
+        {
+          "code": "c",
+          "value": "La classe d'écriture mode d'emploi / Paul Recoursé"
+        }
+      ]
+    },
+    {
+      "tag": "606",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "027219100"
+        },
+        {
+          "code": "a",
+          "value": "Discours (linguistique)"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "606",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "027595404"
+        },
+        {
+          "code": "a",
+          "value": "Intertextualité"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "606",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Creative writing"
+        },
+        {
+          "code": "x",
+          "value": "Congresses"
+        },
+        {
+          "code": "2",
+          "value": "lc"
+        }
+      ]
+    },
+    {
+      "tag": "606",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Editing"
+        },
+        {
+          "code": "x",
+          "value": "Congresses"
+        },
+        {
+          "code": "2",
+          "value": "lc"
+        }
+      ]
+    },
+    {
+      "tag": "606",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Criticism, Textual"
+        },
+        {
+          "code": "x",
+          "value": "Congresses"
+        },
+        {
+          "code": "2",
+          "value": "lc"
+        }
+      ]
+    },
+    {
+      "tag": "608",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "02886431X"
+        },
+        {
+          "code": "a",
+          "value": "Actes de congrès"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "675",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "80"
+        },
+        {
+          "code": "v",
+          "value": "Éd. 1967"
+        }
+      ]
+    },
+    {
+      "tag": "676",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "400"
+        }
+      ]
+    },
+    {
+      "tag": "680",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "PN162"
+        }
+      ]
+    },
+    {
+      "tag": "701",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "030187400"
+        },
+        {
+          "code": "a",
+          "value": "Oriol-Boyer"
+        },
+        {
+          "code": "b",
+          "value": "Claudette"
+        },
+        {
+          "code": "f",
+          "value": "1941-2015"
+        },
+        {
+          "code": "c",
+          "value": "auteure en études littératures comparées"
+        },
+        {
+          "code": "4",
+          "value": "651"
+        }
+      ]
+    },
+    {
+      "tag": "711",
+      "ind1": "0",
+      "ind2": "2",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "029432421"
+        },
+        {
+          "code": "a",
+          "value": "Centre de recherche en didactique et théorie du texte, de l'écriture et du livre"
+        },
+        {
+          "code": "c",
+          "value": "Grenoble, Isère, France"
+        },
+        {
+          "code": "c",
+          "value": "1995-2002"
+        },
+        {
+          "code": "4",
+          "value": "557"
+        }
+      ]
+    },
+    {
+      "tag": "801",
+      "ind1": "#",
+      "ind2": "3",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "BN"
+        },
+        {
+          "code": "c",
+          "value": "19990127"
+        },
+        {
+          "code": "g",
+          "value": "AFNOR"
+        }
+      ]
+    },
+    {
+      "tag": "801",
+      "ind1": "#",
+      "ind2": "3",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "SF"
+        },
+        {
+          "code": "c",
+          "value": "19990209"
+        }
+      ]
+    },
+    {
+      "tag": "801",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "US"
+        },
+        {
+          "code": "b",
+          "value": "OCLC"
+        },
+        {
+          "code": "g",
+          "value": "AACR2"
+        }
+      ]
+    },
+    {
+      "tag": "801",
+      "ind1": "#",
+      "ind2": "2",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "AUROC"
+        }
+      ]
+    },
+    {
+      "tag": "830",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Réforme Rameau Genre-Forme retro actes (ne pas supprimer)"
+        }
+      ]
+    }
+  ],
+  "ppn": "001688219",
+  "deleted": false,
+  "familleDocument": "A",
+  "typeThese": null,
+  "titre": "La Réécriture",
+  "auteur": "[organisé par le] CEDITEL, Centre de recherche en didactique du texte et du livre",
+  "isbn": null,
+  "ocn": null,
+  "dateModification": "22/02/2022",
+  "rcr": "384212103",
+  "typeDocument": "am"
+}

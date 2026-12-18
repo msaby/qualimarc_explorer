@@ -1,0 +1,883 @@
+{
+  "leader": "     cam0 22        450 ",
+  "controlfields": [
+    {
+      "tag": "001",
+      "value": "00095103X"
+    },
+    {
+      "tag": "002",
+      "value": "6,8,12,15,16,18,21,24,25,27,36,38,39,41,46,49,51,56,57,59,60,67,75,80,82,84,85,91,102,170,174"
+    },
+    {
+      "tag": "003",
+      "value": "https://www.sudoc.fr/00095103X"
+    },
+    {
+      "tag": "004",
+      "value": "19840420"
+    },
+    {
+      "tag": "005",
+      "value": "20250418151420.000"
+    },
+    {
+      "tag": "006",
+      "value": "9999"
+    },
+    {
+      "tag": "007",
+      "value": "690292101"
+    },
+    {
+      "tag": "008",
+      "value": "Aax3"
+    }
+  ],
+  "datafields": [
+    {
+      "tag": "010",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "2-7101-0527-6"
+        },
+        {
+          "code": "b",
+          "value": "br."
+        },
+        {
+          "code": "d",
+          "value": "98 F"
+        }
+      ]
+    },
+    {
+      "tag": "020",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "08604370"
+        }
+      ]
+    },
+    {
+      "tag": "021",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "D.L. 85-26551"
+        }
+      ]
+    },
+    {
+      "tag": "033",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "http://catalogue.bnf.fr/ark:/12148/cb348357780"
+        },
+        {
+          "code": "2",
+          "value": "BNF"
+        },
+        {
+          "code": "d",
+          "value": "20180528"
+        }
+      ]
+    },
+    {
+      "tag": "034",
+      "ind1": " ",
+      "ind2": " ",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "OCoLC"
+        },
+        {
+          "code": "0",
+          "value": "300410078"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "ocm14128141"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "sib0729400"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "PRITEC.INRP.020611030001"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "urouen45679"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "DYNIX_BUNAN_27611"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "frBN003610165"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FRBNF348357780000007"
+        },
+        {
+          "code": "z",
+          "value": "FRBNF34835778"
+        },
+        {
+          "code": "d",
+          "value": "20180528"
+        }
+      ]
+    },
+    {
+      "tag": "073",
+      "ind1": "#",
+      "ind2": "0",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "9782710105275"
+        }
+      ]
+    },
+    {
+      "tag": "100",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "19840420h19851985m  y0frey50      ba"
+        },
+        {
+          "code": "Y",
+          "value": "0#"
+        },
+        {
+          "code": "A",
+          "value": "1985"
+        },
+        {
+          "code": "F",
+          "value": "1985"
+        }
+      ]
+    },
+    {
+      "tag": "101",
+      "ind1": "0",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "fre"
+        },
+        {
+          "code": "2",
+          "value": "639-2"
+        }
+      ]
+    },
+    {
+      "tag": "102",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        }
+      ]
+    },
+    {
+      "tag": "104",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "m"
+        },
+        {
+          "code": "b",
+          "value": "y"
+        },
+        {
+          "code": "c",
+          "value": "y"
+        },
+        {
+          "code": "d",
+          "value": "ba"
+        },
+        {
+          "code": "e",
+          "value": "0"
+        },
+        {
+          "code": "f",
+          "value": "fre"
+        }
+      ]
+    },
+    {
+      "tag": "105",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "a   z   000yy"
+        }
+      ]
+    },
+    {
+      "tag": "106",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "r"
+        }
+      ]
+    },
+    {
+      "tag": "181",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "c",
+          "value": "txt"
+        },
+        {
+          "code": "2",
+          "value": "rdacontent"
+        }
+      ]
+    },
+    {
+      "tag": "181",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "a",
+          "value": "i#"
+        },
+        {
+          "code": "b",
+          "value": "xxxe##"
+        }
+      ]
+    },
+    {
+      "tag": "182",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "c",
+          "value": "n"
+        },
+        {
+          "code": "2",
+          "value": "rdamedia"
+        }
+      ]
+    },
+    {
+      "tag": "182",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "a",
+          "value": "n"
+        }
+      ]
+    },
+    {
+      "tag": "183",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "a",
+          "value": "nga"
+        },
+        {
+          "code": "2",
+          "value": "RDAfrCarrier"
+        }
+      ]
+    },
+    {
+      "tag": "200",
+      "ind1": "1",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "L'écriture et le langage écrit de l'enfant"
+        },
+        {
+          "code": "e",
+          "value": "écoles maternelle et élémentaire"
+        },
+        {
+          "code": "f",
+          "value": "Liliane Lurçat"
+        }
+      ]
+    },
+    {
+      "tag": "214",
+      "ind1": "#",
+      "ind2": "0",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Paris"
+        },
+        {
+          "code": "c",
+          "value": "ESF"
+        },
+        {
+          "code": "d",
+          "value": "DL 1985"
+        }
+      ]
+    },
+    {
+      "tag": "215",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "1 vol. (172 p.)"
+        },
+        {
+          "code": "c",
+          "value": "ill."
+        },
+        {
+          "code": "d",
+          "value": "24 cm"
+        }
+      ]
+    },
+    {
+      "tag": "225",
+      "ind1": "2",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Collection Science de l'éducation"
+        },
+        {
+          "code": "x",
+          "value": "0768-0228"
+        },
+        {
+          "code": "v",
+          "value": "98"
+        }
+      ]
+    },
+    {
+      "tag": "305",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Recueil de textes extrait, pour la plupart, de diverses revues et publications, 1963-1973"
+        }
+      ]
+    },
+    {
+      "tag": "410",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "0",
+          "value": "013356917"
+        },
+        {
+          "code": "t",
+          "value": "Collection Science de l'éducation"
+        },
+        {
+          "code": "x",
+          "value": "0768-0228"
+        },
+        {
+          "code": "v",
+          "value": "98"
+        }
+      ]
+    },
+    {
+      "tag": "606",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "040800520"
+        },
+        {
+          "code": "a",
+          "value": "Écriture"
+        },
+        {
+          "code": "2",
+          "value": "fmesh"
+        }
+      ]
+    },
+    {
+      "tag": "606",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "040715302"
+        },
+        {
+          "code": "a",
+          "value": "Écriture manuscrite"
+        },
+        {
+          "code": "3",
+          "value": "040680312"
+        },
+        {
+          "code": "x",
+          "value": "Enfant"
+        },
+        {
+          "code": "2",
+          "value": "fmesh"
+        }
+      ]
+    },
+    {
+      "tag": "606",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "027288390"
+        },
+        {
+          "code": "a",
+          "value": "Écriture"
+        },
+        {
+          "code": "3",
+          "value": "027789861"
+        },
+        {
+          "code": "x",
+          "value": "Étude et enseignement (préscolaire)"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "606",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "027288390"
+        },
+        {
+          "code": "a",
+          "value": "Écriture"
+        },
+        {
+          "code": "3",
+          "value": "027790649"
+        },
+        {
+          "code": "x",
+          "value": "Étude et enseignement (primaire)"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "606",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "027233359"
+        },
+        {
+          "code": "a",
+          "value": "Enfants"
+        },
+        {
+          "code": "x",
+          "value": "Écriture"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "606",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "027288633"
+        },
+        {
+          "code": "a",
+          "value": "Enfants"
+        },
+        {
+          "code": "x",
+          "value": "Langage"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "675",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "37"
+        },
+        {
+          "code": "v",
+          "value": "Éd. 1967"
+        }
+      ]
+    },
+    {
+      "tag": "676",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "370"
+        }
+      ]
+    },
+    {
+      "tag": "680",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "LB1577.F7"
+        },
+        {
+          "code": "b",
+          "value": "L83 1985"
+        }
+      ]
+    },
+    {
+      "tag": "686",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "WS 105.5"
+        },
+        {
+          "code": "2",
+          "value": "usnlm"
+        }
+      ]
+    },
+    {
+      "tag": "700",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "026998181"
+        },
+        {
+          "code": "a",
+          "value": "Lurçat"
+        },
+        {
+          "code": "b",
+          "value": "Liliane"
+        },
+        {
+          "code": "f",
+          "value": "1928-2019"
+        },
+        {
+          "code": "4",
+          "value": "070"
+        }
+      ]
+    },
+    {
+      "tag": "801",
+      "ind1": "#",
+      "ind2": "3",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "Abes"
+        },
+        {
+          "code": "c",
+          "value": "20250418"
+        },
+        {
+          "code": "g",
+          "value": "AFNOR"
+        }
+      ]
+    },
+    {
+      "tag": "801",
+      "ind1": "#",
+      "ind2": "3",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "BN"
+        },
+        {
+          "code": "c",
+          "value": "19990126"
+        },
+        {
+          "code": "g",
+          "value": "AFNOR"
+        }
+      ]
+    },
+    {
+      "tag": "801",
+      "ind1": "#",
+      "ind2": "3",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "SF"
+        },
+        {
+          "code": "c",
+          "value": "19990209"
+        }
+      ]
+    },
+    {
+      "tag": "801",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "US"
+        },
+        {
+          "code": "b",
+          "value": "OCLC"
+        },
+        {
+          "code": "g",
+          "value": "AACR2"
+        }
+      ]
+    },
+    {
+      "tag": "801",
+      "ind1": "#",
+      "ind2": "2",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "AUROC"
+        }
+      ]
+    },
+    {
+      "tag": "801",
+      "ind1": "#",
+      "ind2": "3",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "BN"
+        },
+        {
+          "code": "c",
+          "value": "19840420"
+        },
+        {
+          "code": "g",
+          "value": "AFNOR"
+        }
+      ]
+    }
+  ],
+  "ppn": "00095103X",
+  "deleted": false,
+  "familleDocument": "A",
+  "typeThese": null,
+  "titre": "L'écriture et le langage écrit de l'enfant",
+  "auteur": "Liliane Lurçat",
+  "isbn": "2-7101-0527-6",
+  "ocn": null,
+  "dateModification": "18/04/2025",
+  "rcr": "690292101",
+  "typeDocument": "am"
+}

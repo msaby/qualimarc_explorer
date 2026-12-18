@@ -1,0 +1,24 @@
+{
+  "ppn": "10375167X",
+  "methode": "GET",
+  "url": "https://qualimarc.sudoc.fr/api/v1/getGeneratedId",
+  "status_code": 200,
+  "headers": {
+    "Date": "Thu, 15 Oct 2026 09:52:51 GMT",
+    "Server": "Apache",
+    "Vary": "Origin,Access-Control-Request-Method,Access-Control-Request-Headers",
+    "X-Content-Type-Options": "nosniff",
+    "X-XSS-Protection": "1; mode=block",
+    "Cache-Control": "no-cache, no-store, max-age=0, must-revalidate",
+    "Pragma": "no-cache",
+    "Expires": "0",
+    "X-Frame-Options": "DENY",
+    "Content-Type": "application/json",
+    "Keep-Alive": "timeout=5, max=88",
+    "Connection": "Keep-Alive",
+    "Transfer-Encoding": "chunked"
+  },
+  "encodage": "utf-8",
+  "taille_corps_octets": 6,
+  "tentative": 1
+}

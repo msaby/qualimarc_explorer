@@ -1,0 +1,1188 @@
+{
+  "leader": "     cam0 22        450 ",
+  "controlfields": [
+    {
+      "tag": "001",
+      "value": "002307510"
+    },
+    {
+      "tag": "002",
+      "value": "4,5,15,16,18,24,25,27,36,38,41,45,49,51,56,60,62,67,68,72,75,84,86,88,94,102,120,135,159,170,174,175,402,422,426,428"
+    },
+    {
+      "tag": "003",
+      "value": "https://www.sudoc.fr/002307510"
+    },
+    {
+      "tag": "004",
+      "value": "19720101"
+    },
+    {
+      "tag": "005",
+      "value": "20260617134528.000"
+    },
+    {
+      "tag": "006",
+      "value": "9999"
+    },
+    {
+      "tag": "007",
+      "value": "384212101"
+    },
+    {
+      "tag": "008",
+      "value": "Aax3"
+    }
+  ],
+  "datafields": [
+    {
+      "tag": "010",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "2-7071-0678-X"
+        },
+        {
+          "code": "b",
+          "value": "br."
+        }
+      ]
+    },
+    {
+      "tag": "020",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "07120696"
+        }
+      ]
+    },
+    {
+      "tag": "021",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "D.L. 71-20696"
+        }
+      ]
+    },
+    {
+      "tag": "033",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "http://catalogue.bnf.fr/ark:/12148/cb35433055c"
+        },
+        {
+          "code": "2",
+          "value": "BNF"
+        },
+        {
+          "code": "d",
+          "value": "20180530"
+        }
+      ]
+    },
+    {
+      "tag": "034",
+      "ind1": " ",
+      "ind2": " ",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "OCoLC"
+        },
+        {
+          "code": "0",
+          "value": "25144890"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": " ",
+      "ind2": " ",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "109250125"
+        },
+        {
+          "code": "9",
+          "value": "sudoc"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": " ",
+      "ind2": " ",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "121116158"
+        },
+        {
+          "code": "9",
+          "value": "sudoc"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": " ",
+      "ind2": " ",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "150240600"
+        },
+        {
+          "code": "9",
+          "value": "sudoc"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "ocm25144890"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "sib1184514"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Evry10065"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "AIC14480291"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "sib0454884"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "urouen64420"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "PRITEC.CAEN.020520604002"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "PRITEC.INRP.010170238001"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "PRITEC.ROUEN.120043824001"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "PRITEC.ROUEN.120042810001"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "PRITEC.ROUEN.120042811001"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "frBN012846588"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FRBNF354330550000006"
+        },
+        {
+          "code": "z",
+          "value": "FRBNF35433055"
+        },
+        {
+          "code": "d",
+          "value": "20180530"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "ICPHz110400"
+        }
+      ]
+    },
+    {
+      "tag": "100",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "19720101h19711971k  y0frey50      ba"
+        },
+        {
+          "code": "Y",
+          "value": "0#"
+        },
+        {
+          "code": "A",
+          "value": "1971"
+        },
+        {
+          "code": "F",
+          "value": "1971"
+        }
+      ]
+    },
+    {
+      "tag": "101",
+      "ind1": "0",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "fre"
+        },
+        {
+          "code": "2",
+          "value": "639-2"
+        }
+      ]
+    },
+    {
+      "tag": "102",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        }
+      ]
+    },
+    {
+      "tag": "104",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "k"
+        },
+        {
+          "code": "b",
+          "value": "y"
+        },
+        {
+          "code": "c",
+          "value": "y"
+        },
+        {
+          "code": "d",
+          "value": "ba"
+        },
+        {
+          "code": "e",
+          "value": "0"
+        },
+        {
+          "code": "f",
+          "value": "fre"
+        }
+      ]
+    },
+    {
+      "tag": "105",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "af  a   000yy"
+        }
+      ]
+    },
+    {
+      "tag": "106",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "r"
+        }
+      ]
+    },
+    {
+      "tag": "181",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "c",
+          "value": "txt"
+        },
+        {
+          "code": "2",
+          "value": "rdacontent"
+        }
+      ]
+    },
+    {
+      "tag": "181",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "a",
+          "value": "i#"
+        },
+        {
+          "code": "b",
+          "value": "xxxe##"
+        }
+      ]
+    },
+    {
+      "tag": "182",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "c",
+          "value": "n"
+        },
+        {
+          "code": "2",
+          "value": "rdamedia"
+        }
+      ]
+    },
+    {
+      "tag": "182",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "a",
+          "value": "n"
+        }
+      ]
+    },
+    {
+      "tag": "183",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "a",
+          "value": "nga"
+        },
+        {
+          "code": "2",
+          "value": "RDAfrCarrier"
+        }
+      ]
+    },
+    {
+      "tag": "200",
+      "ind1": "1",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "De la classe coopérative à la pédagogie institutionnelle"
+        },
+        {
+          "code": "f",
+          "value": "Aïda Vasquez, Fernand Oury"
+        },
+        {
+          "code": "g",
+          "value": "préface de Jean Oury"
+        }
+      ]
+    },
+    {
+      "tag": "214",
+      "ind1": "#",
+      "ind2": "0",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Paris"
+        },
+        {
+          "code": "c",
+          "value": "François Maspero"
+        },
+        {
+          "code": "d",
+          "value": "1971"
+        }
+      ]
+    },
+    {
+      "tag": "215",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "1 volume (768 pages-[15] pages de planches)"
+        },
+        {
+          "code": "c",
+          "value": "illustrations, couverture illustrée"
+        },
+        {
+          "code": "d",
+          "value": "22 cm"
+        }
+      ]
+    },
+    {
+      "tag": "225",
+      "ind1": "2",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Textes à l'appui"
+        },
+        {
+          "code": "i",
+          "value": "Série Pédagogique"
+        }
+      ]
+    },
+    {
+      "tag": "305",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Autre tirage : 1974"
+        }
+      ]
+    },
+    {
+      "tag": "316",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "5",
+          "value": "751062210:746164335"
+        },
+        {
+          "code": "a",
+          "value": "Dédicace des auteurs"
+        }
+      ]
+    },
+    {
+      "tag": "316",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "5",
+          "value": "751062210:746164335"
+        },
+        {
+          "code": "a",
+          "value": "Annotations. Contient 3 marque-pages, dont 2 feuilles de notes de Daniel Hameline"
+        }
+      ]
+    },
+    {
+      "tag": "317",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "5",
+          "value": "452342208:594958717"
+        },
+        {
+          "code": "a",
+          "value": "Fonds de conservation ESPE CVL"
+        }
+      ]
+    },
+    {
+      "tag": "317",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "5",
+          "value": "751052322:499138481"
+        },
+        {
+          "code": "a",
+          "value": "Fonds Jacques Lévine, don de l'AGSAS, 2013. LEV 149"
+        }
+      ]
+    },
+    {
+      "tag": "320",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Notes bibliographiques. Bibliographie p. [760]-768"
+        }
+      ]
+    },
+    {
+      "tag": "410",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "0",
+          "value": "001035037"
+        },
+        {
+          "code": "t",
+          "value": "Textes à l'appui. Série Pédagogie"
+        },
+        {
+          "code": "x",
+          "value": "2426-2234"
+        }
+      ]
+    },
+    {
+      "tag": "579",
+      "ind1": " ",
+      "ind2": " ",
+      "subFields": [
+        {
+          "code": "1",
+          "value": "0499"
+        },
+        {
+          "code": "3",
+          "value": "211761869"
+        },
+        {
+          "code": "t",
+          "value": "De la classe coopérative à la pédagogie institutionnelle"
+        }
+      ]
+    },
+    {
+      "tag": "606",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "027288757"
+        },
+        {
+          "code": "a",
+          "value": "Enseignement primaire"
+        },
+        {
+          "code": "3",
+          "value": "027226794"
+        },
+        {
+          "code": "y",
+          "value": "France"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "606",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "02725447X"
+        },
+        {
+          "code": "a",
+          "value": "Enseignement"
+        },
+        {
+          "code": "x",
+          "value": "Travail de groupe"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "606",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "027530809"
+        },
+        {
+          "code": "a",
+          "value": "Pédagogie institutionnelle"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "606",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "027327752"
+        },
+        {
+          "code": "a",
+          "value": "Enseignement"
+        },
+        {
+          "code": "x",
+          "value": "Innovations"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "606",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "027278204"
+        },
+        {
+          "code": "a",
+          "value": "Éducation"
+        },
+        {
+          "code": "x",
+          "value": "Philosophie"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "606",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "027432343"
+        },
+        {
+          "code": "a",
+          "value": "Éducation"
+        },
+        {
+          "code": "x",
+          "value": "Recherche"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "606",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "02722693X"
+        },
+        {
+          "code": "a",
+          "value": "Pédagogie Freinet"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "606",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "02722404X"
+        },
+        {
+          "code": "a",
+          "value": "Enseignement non-directif"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "676",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "370.78"
+        }
+      ]
+    },
+    {
+      "tag": "680",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "LB1028"
+        }
+      ]
+    },
+    {
+      "tag": "700",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "033029350"
+        },
+        {
+          "code": "a",
+          "value": "Vasquez"
+        },
+        {
+          "code": "b",
+          "value": "Aïda"
+        },
+        {
+          "code": "f",
+          "value": "19..-...."
+        },
+        {
+          "code": "4",
+          "value": "070"
+        }
+      ]
+    },
+    {
+      "tag": "701",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "033029326"
+        },
+        {
+          "code": "a",
+          "value": "Oury"
+        },
+        {
+          "code": "b",
+          "value": "Fernand"
+        },
+        {
+          "code": "f",
+          "value": "1920-1998"
+        },
+        {
+          "code": "4",
+          "value": "070"
+        }
+      ]
+    },
+    {
+      "tag": "702",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "027054594"
+        },
+        {
+          "code": "a",
+          "value": "Oury"
+        },
+        {
+          "code": "b",
+          "value": "Jean"
+        },
+        {
+          "code": "f",
+          "value": "1924-2014"
+        },
+        {
+          "code": "4",
+          "value": "080"
+        }
+      ]
+    },
+    {
+      "tag": "702",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "5",
+          "value": "751052322:499138481"
+        },
+        {
+          "code": "3",
+          "value": "115729437"
+        },
+        {
+          "code": "a",
+          "value": "Lévine"
+        },
+        {
+          "code": "b",
+          "value": "Jacques"
+        },
+        {
+          "code": "f",
+          "value": "1923-2008"
+        },
+        {
+          "code": "4",
+          "value": "390"
+        }
+      ]
+    },
+    {
+      "tag": "702",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "5",
+          "value": "751062210:746164335"
+        },
+        {
+          "code": "3",
+          "value": "026913356"
+        },
+        {
+          "code": "a",
+          "value": "Hameline"
+        },
+        {
+          "code": "b",
+          "value": "Daniel"
+        },
+        {
+          "code": "f",
+          "value": "1931-...."
+        },
+        {
+          "code": "4",
+          "value": "320"
+        }
+      ]
+    },
+    {
+      "tag": "712",
+      "ind1": "0",
+      "ind2": "2",
+      "subFields": [
+        {
+          "code": "5",
+          "value": "751052322:499138481"
+        },
+        {
+          "code": "3",
+          "value": "104170069"
+        },
+        {
+          "code": "a",
+          "value": "Association des groupes de soutien au soutien"
+        },
+        {
+          "code": "c",
+          "value": "Lyon"
+        },
+        {
+          "code": "4",
+          "value": "320"
+        }
+      ]
+    },
+    {
+      "tag": "801",
+      "ind1": "#",
+      "ind2": "3",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "BN"
+        },
+        {
+          "code": "c",
+          "value": "19990127"
+        },
+        {
+          "code": "g",
+          "value": "AFNOR"
+        }
+      ]
+    },
+    {
+      "tag": "801",
+      "ind1": "#",
+      "ind2": "3",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "SF"
+        },
+        {
+          "code": "c",
+          "value": "19990209"
+        }
+      ]
+    },
+    {
+      "tag": "801",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "US"
+        },
+        {
+          "code": "b",
+          "value": "OCLC"
+        },
+        {
+          "code": "g",
+          "value": "AACR2"
+        }
+      ]
+    },
+    {
+      "tag": "801",
+      "ind1": "#",
+      "ind2": "2",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "AUROC"
+        }
+      ]
+    },
+    {
+      "tag": "801",
+      "ind1": "#",
+      "ind2": "3",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "BN"
+        },
+        {
+          "code": "c",
+          "value": "19720101"
+        },
+        {
+          "code": "g",
+          "value": "AFNOR"
+        }
+      ]
+    }
+  ],
+  "ppn": "002307510",
+  "deleted": false,
+  "familleDocument": "A",
+  "typeThese": null,
+  "titre": "De la classe coopérative à la pédagogie institutionnelle",
+  "auteur": "Aïda Vasquez, Fernand Oury",
+  "isbn": "2-7071-0678-X",
+  "ocn": null,
+  "dateModification": "17/06/2026",
+  "rcr": "384212101",
+  "typeDocument": "am"
+}

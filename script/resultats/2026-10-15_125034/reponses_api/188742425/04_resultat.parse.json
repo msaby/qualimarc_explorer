@@ -1,0 +1,595 @@
+{
+  "leader": "     cam0 22        450 ",
+  "controlfields": [
+    {
+      "tag": "001",
+      "value": "188742425"
+    },
+    {
+      "tag": "002",
+      "value": "85,167"
+    },
+    {
+      "tag": "003",
+      "value": "https://www.sudoc.fr/188742425"
+    },
+    {
+      "tag": "004",
+      "value": "20151012"
+    },
+    {
+      "tag": "005",
+      "value": "20260116111850.000"
+    },
+    {
+      "tag": "006",
+      "value": "315552355"
+    },
+    {
+      "tag": "007",
+      "value": "930792103"
+    },
+    {
+      "tag": "008",
+      "value": "Aax3"
+    }
+  ],
+  "datafields": [
+    {
+      "tag": "010",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "2-8442-0179-2"
+        },
+        {
+          "code": "b",
+          "value": "broché"
+        },
+        {
+          "code": "d",
+          "value": "5 EUR"
+        }
+      ]
+    },
+    {
+      "tag": "010",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "978-2-36474-709-8"
+        },
+        {
+          "code": "b",
+          "value": "réimpr. 2015"
+        }
+      ]
+    },
+    {
+      "tag": "020",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "00249643"
+        }
+      ]
+    },
+    {
+      "tag": "021",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "DL 02-38483"
+        }
+      ]
+    },
+    {
+      "tag": "033",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "http://catalogue.bnf.fr/ark:/12148/cb389114388"
+        },
+        {
+          "code": "2",
+          "value": "BNF"
+        },
+        {
+          "code": "d",
+          "value": "20180731"
+        }
+      ]
+    },
+    {
+      "tag": "034",
+      "ind1": " ",
+      "ind2": " ",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "OCoLC"
+        },
+        {
+          "code": "0",
+          "value": "401544129"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FRBNF38911438000000X"
+        },
+        {
+          "code": "z",
+          "value": "FRBNF38911438"
+        },
+        {
+          "code": "d",
+          "value": "20180731"
+        }
+      ]
+    },
+    {
+      "tag": "073",
+      "ind1": "#",
+      "ind2": "0",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "9782844201799"
+        }
+      ]
+    },
+    {
+      "tag": "073",
+      "ind1": "#",
+      "ind2": "0",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "9782364747098"
+        },
+        {
+          "code": "b",
+          "value": "réimpr. 2015"
+        }
+      ]
+    },
+    {
+      "tag": "100",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "20151012d2002    a  y0frey50      ba"
+        },
+        {
+          "code": "Y",
+          "value": "0#"
+        },
+        {
+          "code": "A",
+          "value": "2002"
+        }
+      ]
+    },
+    {
+      "tag": "101",
+      "ind1": "0",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "fre"
+        },
+        {
+          "code": "2",
+          "value": "639-2"
+        }
+      ]
+    },
+    {
+      "tag": "102",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        }
+      ]
+    },
+    {
+      "tag": "104",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "a"
+        },
+        {
+          "code": "b",
+          "value": "y"
+        },
+        {
+          "code": "c",
+          "value": "y"
+        },
+        {
+          "code": "d",
+          "value": "ba"
+        },
+        {
+          "code": "e",
+          "value": "0"
+        },
+        {
+          "code": "f",
+          "value": "fre"
+        }
+      ]
+    },
+    {
+      "tag": "105",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "y   ||||000ay"
+        }
+      ]
+    },
+    {
+      "tag": "106",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "r"
+        }
+      ]
+    },
+    {
+      "tag": "181",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "c",
+          "value": "txt"
+        },
+        {
+          "code": "2",
+          "value": "rdacontent"
+        }
+      ]
+    },
+    {
+      "tag": "181",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "a",
+          "value": "i#"
+        },
+        {
+          "code": "b",
+          "value": "xxxe##"
+        }
+      ]
+    },
+    {
+      "tag": "182",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "c",
+          "value": "n"
+        },
+        {
+          "code": "2",
+          "value": "rdamedia"
+        }
+      ]
+    },
+    {
+      "tag": "182",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "a",
+          "value": "n"
+        }
+      ]
+    },
+    {
+      "tag": "183",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "a",
+          "value": "nga"
+        },
+        {
+          "code": "2",
+          "value": "RDAfrCarrier"
+        }
+      ]
+    },
+    {
+      "tag": "200",
+      "ind1": "1",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Le Père Tire-Bras"
+        },
+        {
+          "code": "f",
+          "value": "Jean-François Chabas"
+        }
+      ]
+    },
+    {
+      "tag": "214",
+      "ind1": "#",
+      "ind2": "0",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "[Paris]"
+        },
+        {
+          "code": "c",
+          "value": "Thierry Magnier"
+        },
+        {
+          "code": "d",
+          "value": "2002"
+        }
+      ]
+    },
+    {
+      "tag": "215",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "1 vol. (46 p.)"
+        },
+        {
+          "code": "d",
+          "value": "15 cm"
+        }
+      ]
+    },
+    {
+      "tag": "225",
+      "ind1": "2",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Petite poche"
+        }
+      ]
+    },
+    {
+      "tag": "410",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "0",
+          "value": "073604771"
+        },
+        {
+          "code": "t",
+          "value": "Petite poche"
+        },
+        {
+          "code": "x",
+          "value": "1636-7480"
+        }
+      ]
+    },
+    {
+      "tag": "579",
+      "ind1": " ",
+      "ind2": " ",
+      "subFields": [
+        {
+          "code": "1",
+          "value": "0499"
+        },
+        {
+          "code": "3",
+          "value": "218967470"
+        },
+        {
+          "code": "t",
+          "value": "Le  Père Tire-Bras"
+        }
+      ]
+    },
+    {
+      "tag": "608",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "077072774"
+        },
+        {
+          "code": "a",
+          "value": "Roman pour la jeunesse"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "686",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "809"
+        },
+        {
+          "code": "2",
+          "value": "Cadre de classement de la Bibliographie nationale française"
+        }
+      ]
+    },
+    {
+      "tag": "700",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "034510877"
+        },
+        {
+          "code": "a",
+          "value": "Chabas"
+        },
+        {
+          "code": "b",
+          "value": "Jean-François"
+        },
+        {
+          "code": "f",
+          "value": "1967-...."
+        },
+        {
+          "code": "c",
+          "value": "romancier"
+        },
+        {
+          "code": "4",
+          "value": "070"
+        }
+      ]
+    },
+    {
+      "tag": "801",
+      "ind1": "#",
+      "ind2": "3",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "Abes"
+        },
+        {
+          "code": "c",
+          "value": "20260116"
+        },
+        {
+          "code": "g",
+          "value": "AFNOR"
+        }
+      ]
+    },
+    {
+      "tag": "801",
+      "ind1": "#",
+      "ind2": "0",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "FR-751131015"
+        },
+        {
+          "code": "c",
+          "value": "20021113"
+        },
+        {
+          "code": "g",
+          "value": "AFNOR"
+        },
+        {
+          "code": "2",
+          "value": "intermrc"
+        }
+      ]
+    }
+  ],
+  "ppn": "188742425",
+  "deleted": false,
+  "familleDocument": "A",
+  "typeThese": null,
+  "titre": "Le Père Tire-Bras",
+  "auteur": "Jean-François Chabas",
+  "isbn": "2-8442-0179-2",
+  "ocn": null,
+  "dateModification": "16/01/2026",
+  "rcr": "930792103",
+  "typeDocument": "am"
+}

@@ -1,0 +1,10 @@
+{
+  "date_fin": "2026-10-15T14:44:06.507711+02:00",
+  "nombre_ppn": 21,
+  "compteurs": {
+    "termine": 21,
+    "non_confirme": 0,
+    "echec": 0
+  },
+  "dossier_resultats": "C:\\Users\\saby\\Documents\\Projets\\qualimarc_explorer\\script\\resultats\\2026-10-15_144332"
+}

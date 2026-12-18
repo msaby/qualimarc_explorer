@@ -1,0 +1,454 @@
+{
+  "leader": "     cam0 22        450 ",
+  "controlfields": [
+    {
+      "tag": "001",
+      "value": "006742149"
+    },
+    {
+      "tag": "002",
+      "value": "6,16,36,41,167"
+    },
+    {
+      "tag": "003",
+      "value": "https://www.sudoc.fr/006742149"
+    },
+    {
+      "tag": "004",
+      "value": "19891116"
+    },
+    {
+      "tag": "005",
+      "value": "20231015200137.000"
+    },
+    {
+      "tag": "006",
+      "value": "9999"
+    },
+    {
+      "tag": "007",
+      "value": "1999"
+    },
+    {
+      "tag": "008",
+      "value": "Aax3"
+    }
+  ],
+  "datafields": [
+    {
+      "tag": "010",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "2-09-146335-3"
+        }
+      ]
+    },
+    {
+      "tag": "034",
+      "ind1": " ",
+      "ind2": " ",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "OCoLC"
+        },
+        {
+          "code": "0",
+          "value": "53743712"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "sib0174150"
+        }
+      ]
+    },
+    {
+      "tag": "073",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "9782091463353"
+        }
+      ]
+    },
+    {
+      "tag": "100",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "19891116d1987    ||||0frey50      ba"
+        },
+        {
+          "code": "Y",
+          "value": "0#"
+        },
+        {
+          "code": "A",
+          "value": "1987"
+        }
+      ]
+    },
+    {
+      "tag": "101",
+      "ind1": "0",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "fre"
+        },
+        {
+          "code": "2",
+          "value": "639-2"
+        }
+      ]
+    },
+    {
+      "tag": "102",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        }
+      ]
+    },
+    {
+      "tag": "104",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "c",
+          "value": "y"
+        },
+        {
+          "code": "d",
+          "value": "ba"
+        },
+        {
+          "code": "e",
+          "value": "0"
+        },
+        {
+          "code": "f",
+          "value": "fre"
+        }
+      ]
+    },
+    {
+      "tag": "181",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "c",
+          "value": "txt"
+        },
+        {
+          "code": "2",
+          "value": "rdacontent"
+        }
+      ]
+    },
+    {
+      "tag": "181",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "a",
+          "value": "i#"
+        },
+        {
+          "code": "b",
+          "value": "xxxe##"
+        }
+      ]
+    },
+    {
+      "tag": "182",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "c",
+          "value": "n"
+        },
+        {
+          "code": "2",
+          "value": "rdamedia"
+        }
+      ]
+    },
+    {
+      "tag": "182",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "a",
+          "value": "n"
+        }
+      ]
+    },
+    {
+      "tag": "183",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "a",
+          "value": "nga"
+        },
+        {
+          "code": "2",
+          "value": "RDAfrCarrier"
+        }
+      ]
+    },
+    {
+      "tag": "200",
+      "ind1": "1",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "La tête ailleurs"
+        },
+        {
+          "code": "e",
+          "value": "comprendre, maîtriser, prévenir l'échec scolaire"
+        },
+        {
+          "code": "f",
+          "value": "Docteur Cyrille Cahen"
+        }
+      ]
+    },
+    {
+      "tag": "214",
+      "ind1": "#",
+      "ind2": "0",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Paris"
+        },
+        {
+          "code": "c",
+          "value": "Éducation Fernand Nathan"
+        }
+      ]
+    },
+    {
+      "tag": "214",
+      "ind1": " ",
+      "ind2": "4",
+      "subFields": [
+        {
+          "code": "d",
+          "value": "C 1987"
+        }
+      ]
+    },
+    {
+      "tag": "215",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "1 vol. (111 p.)"
+        },
+        {
+          "code": "d",
+          "value": "couv. ill. en coul. 23 cm"
+        }
+      ]
+    },
+    {
+      "tag": "225",
+      "ind1": "1",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Education"
+        }
+      ]
+    },
+    {
+      "tag": "330",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Cet ouvrage est le fruit de l'expérience d'un psychiatre, qui pendant une quinzaine d'années, a rencontré et aidé des jeunes confrontés à l'échec scolaire. Son approche inspirée des concepts et de la méthode élaboré par Paul Diel, se révèle d'une grande fécondité et constitue un outil précieux pour tout adulte - enseignant , parent, soignant - qui veut comprendre et maîtriser ces problèmes."
+        },
+        {
+          "code": "2",
+          "value": "source : 4ème de couverture"
+        }
+      ]
+    },
+    {
+      "tag": "410",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "0",
+          "value": "013425617"
+        },
+        {
+          "code": "t",
+          "value": "Education (Paris, 1983)"
+        },
+        {
+          "code": "x",
+          "value": "0764-2199"
+        }
+      ]
+    },
+    {
+      "tag": "606",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "027232573"
+        },
+        {
+          "code": "a",
+          "value": "Échec scolaire"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "700",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "029306825"
+        },
+        {
+          "code": "a",
+          "value": "Cahen"
+        },
+        {
+          "code": "b",
+          "value": "Cyrille"
+        },
+        {
+          "code": "f",
+          "value": "1932-2021"
+        },
+        {
+          "code": "c",
+          "value": "neuro-psychiatre"
+        },
+        {
+          "code": "4",
+          "value": "070"
+        }
+      ]
+    },
+    {
+      "tag": "801",
+      "ind1": "#",
+      "ind2": "3",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "Abes"
+        },
+        {
+          "code": "c",
+          "value": "20231015"
+        },
+        {
+          "code": "g",
+          "value": "AFNOR"
+        }
+      ]
+    },
+    {
+      "tag": "801",
+      "ind1": "#",
+      "ind2": "3",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "SF"
+        },
+        {
+          "code": "c",
+          "value": "19990209"
+        }
+      ]
+    }
+  ],
+  "ppn": "006742149",
+  "deleted": false,
+  "familleDocument": "A",
+  "typeThese": null,
+  "titre": "La tête ailleurs",
+  "auteur": "Docteur Cyrille Cahen",
+  "isbn": "2-09-146335-3",
+  "ocn": null,
+  "dateModification": "15/10/2023",
+  "rcr": "1999",
+  "typeDocument": "am"
+}

@@ -1,0 +1,657 @@
+{
+  "leader": "     cam0 22        450 ",
+  "controlfields": [
+    {
+      "tag": "001",
+      "value": "25239559X"
+    },
+    {
+      "tag": "002",
+      "value": "18"
+    },
+    {
+      "tag": "003",
+      "value": "https://www.sudoc.fr/25239559X"
+    },
+    {
+      "tag": "004",
+      "value": "20210107"
+    },
+    {
+      "tag": "005",
+      "value": "20210108025457.000"
+    },
+    {
+      "tag": "006",
+      "value": "505022202"
+    },
+    {
+      "tag": "007",
+      "value": "0499"
+    },
+    {
+      "tag": "008",
+      "value": "Aax3"
+    }
+  ],
+  "datafields": [
+    {
+      "tag": "010",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "978-2-211-08384-3"
+        }
+      ]
+    },
+    {
+      "tag": "034",
+      "ind1": " ",
+      "ind2": " ",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "OCoLC"
+        },
+        {
+          "code": "0",
+          "value": "1229955870"
+        }
+      ]
+    },
+    {
+      "tag": "073",
+      "ind1": "#",
+      "ind2": "0",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "9782211083843"
+        }
+      ]
+    },
+    {
+      "tag": "100",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "20210107h20192004a  y0frey50      ba"
+        },
+        {
+          "code": "Y",
+          "value": "0#"
+        },
+        {
+          "code": "A",
+          "value": "2019"
+        },
+        {
+          "code": "F",
+          "value": "2004"
+        }
+      ]
+    },
+    {
+      "tag": "101",
+      "ind1": "0",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "fre"
+        },
+        {
+          "code": "2",
+          "value": "639-2"
+        }
+      ]
+    },
+    {
+      "tag": "102",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        }
+      ]
+    },
+    {
+      "tag": "104",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "a"
+        },
+        {
+          "code": "b",
+          "value": "y"
+        },
+        {
+          "code": "c",
+          "value": "y"
+        },
+        {
+          "code": "d",
+          "value": "ba"
+        },
+        {
+          "code": "e",
+          "value": "0"
+        },
+        {
+          "code": "f",
+          "value": "fre"
+        }
+      ]
+    },
+    {
+      "tag": "105",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "a   z   000ay"
+        }
+      ]
+    },
+    {
+      "tag": "106",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "r"
+        }
+      ]
+    },
+    {
+      "tag": "181",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "c",
+          "value": "txt"
+        },
+        {
+          "code": "2",
+          "value": "rdacontent"
+        }
+      ]
+    },
+    {
+      "tag": "181",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z02"
+        },
+        {
+          "code": "c",
+          "value": "sti"
+        },
+        {
+          "code": "2",
+          "value": "rdacontent"
+        }
+      ]
+    },
+    {
+      "tag": "181",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "a",
+          "value": "i#"
+        },
+        {
+          "code": "b",
+          "value": "xxxe##"
+        }
+      ]
+    },
+    {
+      "tag": "181",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z02"
+        },
+        {
+          "code": "a",
+          "value": "b#"
+        },
+        {
+          "code": "b",
+          "value": "xb2e##"
+        }
+      ]
+    },
+    {
+      "tag": "182",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "c",
+          "value": "n"
+        },
+        {
+          "code": "2",
+          "value": "rdamedia"
+        }
+      ]
+    },
+    {
+      "tag": "182",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z02"
+        },
+        {
+          "code": "c",
+          "value": "n"
+        },
+        {
+          "code": "2",
+          "value": "rdamedia"
+        }
+      ]
+    },
+    {
+      "tag": "182",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "a",
+          "value": "n"
+        }
+      ]
+    },
+    {
+      "tag": "182",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z02"
+        },
+        {
+          "code": "a",
+          "value": "n"
+        }
+      ]
+    },
+    {
+      "tag": "183",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "6",
+          "value": "z02"
+        },
+        {
+          "code": "a",
+          "value": "nga"
+        },
+        {
+          "code": "2",
+          "value": "RDAfrCarrier"
+        }
+      ]
+    },
+    {
+      "tag": "200",
+      "ind1": "1",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Léo Corbeau et Gaspard Renard"
+        },
+        {
+          "code": "f",
+          "value": "Olga Lecaye"
+        },
+        {
+          "code": "g",
+          "value": "Grégoire Solotareff"
+        }
+      ]
+    },
+    {
+      "tag": "214",
+      "ind1": "#",
+      "ind2": "0",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Paris"
+        },
+        {
+          "code": "c",
+          "value": "l'École des loisirs"
+        },
+        {
+          "code": "d",
+          "value": "DL 2019"
+        }
+      ]
+    },
+    {
+      "tag": "215",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "1 vol. (37 p.)"
+        },
+        {
+          "code": "c",
+          "value": "ill. en coul., couv. ill. en coul."
+        },
+        {
+          "code": "d",
+          "value": "15 x 19 cm"
+        }
+      ]
+    },
+    {
+      "tag": "300",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Cet album fait partie de la sélection officielle 2013, 2018 ou liste de référence du ministère pour le cycle 2"
+        }
+      ]
+    },
+    {
+      "tag": "305",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Première édition dans la collection Lutin Poche : 2006"
+        }
+      ]
+    },
+    {
+      "tag": "330",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "La suite de la célèbre fable de La Fontaine \"Le corbeau et le renard\"... En effet, Léo Corbeau et Gaspard Renard aimeraient jouer ensemble, mais leurs grands-pères sont fachés depuis cette vieille histoire !"
+        }
+      ]
+    },
+    {
+      "tag": "579",
+      "ind1": " ",
+      "ind2": " ",
+      "subFields": [
+        {
+          "code": "1",
+          "value": "0499"
+        },
+        {
+          "code": "3",
+          "value": "216503582"
+        },
+        {
+          "code": "t",
+          "value": "Léo Corbeau et Gaspard Renard"
+        }
+      ]
+    },
+    {
+      "tag": "606",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "027321142"
+        },
+        {
+          "code": "a",
+          "value": "Livres illustrés pour enfants"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "606",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "027301524"
+        },
+        {
+          "code": "a",
+          "value": "Amitié"
+        },
+        {
+          "code": "3",
+          "value": "028626931"
+        },
+        {
+          "code": "x",
+          "value": "Ouvrages pour la jeunesse"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "606",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "027509931"
+        },
+        {
+          "code": "a",
+          "value": "Fables"
+        },
+        {
+          "code": "3",
+          "value": "028626931"
+        },
+        {
+          "code": "x",
+          "value": "Ouvrages pour la jeunesse"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "608",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "027321142"
+        },
+        {
+          "code": "a",
+          "value": "Livres illustrés pour enfants"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "686",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "809"
+        },
+        {
+          "code": "2",
+          "value": "Cadre de classement de la Bibliographie nationale française"
+        }
+      ]
+    },
+    {
+      "tag": "700",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "028731069"
+        },
+        {
+          "code": "a",
+          "value": "Lecaye"
+        },
+        {
+          "code": "b",
+          "value": "Olga"
+        },
+        {
+          "code": "f",
+          "value": "1916-2004"
+        },
+        {
+          "code": "c",
+          "value": "illustratrice"
+        },
+        {
+          "code": "4",
+          "value": "070"
+        }
+      ]
+    },
+    {
+      "tag": "701",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "028583590"
+        },
+        {
+          "code": "a",
+          "value": "Solotareff"
+        },
+        {
+          "code": "b",
+          "value": "Grégoire"
+        },
+        {
+          "code": "f",
+          "value": "1953-...."
+        },
+        {
+          "code": "c",
+          "value": "Auteur-illustrateur"
+        },
+        {
+          "code": "4",
+          "value": "440"
+        }
+      ]
+    },
+    {
+      "tag": "801",
+      "ind1": "#",
+      "ind2": "3",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "Abes"
+        },
+        {
+          "code": "c",
+          "value": "20210108"
+        },
+        {
+          "code": "g",
+          "value": "AFNOR"
+        }
+      ]
+    }
+  ],
+  "ppn": "25239559X",
+  "deleted": false,
+  "familleDocument": "A",
+  "typeThese": null,
+  "titre": "Léo Corbeau et Gaspard Renard",
+  "auteur": "Olga Lecaye",
+  "isbn": "978-2-211-08384-3",
+  "ocn": null,
+  "dateModification": "08/01/2021",
+  "rcr": "0499",
+  "typeDocument": "am"
+}

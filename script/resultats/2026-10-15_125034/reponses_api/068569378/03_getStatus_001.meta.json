@@ -1,0 +1,24 @@
+{
+  "ppn": "068569378",
+  "methode": "GET",
+  "url": "https://qualimarc.sudoc.fr/api/v1/getStatus/719347",
+  "status_code": 200,
+  "headers": {
+    "Date": "Thu, 15 Oct 2026 10:50:49 GMT",
+    "Server": "Apache",
+    "Vary": "Origin,Access-Control-Request-Method,Access-Control-Request-Headers",
+    "X-Content-Type-Options": "nosniff",
+    "X-XSS-Protection": "1; mode=block",
+    "Cache-Control": "no-cache, no-store, max-age=0, must-revalidate",
+    "Pragma": "no-cache",
+    "Expires": "0",
+    "X-Frame-Options": "DENY",
+    "Content-Type": "application/json",
+    "Content-Length": "4",
+    "Keep-Alive": "timeout=5, max=74",
+    "Connection": "Keep-Alive"
+  },
+  "encodage": "utf-8",
+  "taille_corps_octets": 4,
+  "tentative": 1
+}

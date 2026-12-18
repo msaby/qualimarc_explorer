@@ -1,0 +1,658 @@
+{
+  "leader": "     cam0 22        450 ",
+  "controlfields": [
+    {
+      "tag": "001",
+      "value": "123110521"
+    },
+    {
+      "tag": "002",
+      "value": "5,9,15,16,18,19,21,23,24,25,27,29,32,35,38,45,49,51,56,57,60,63,67,75,84,102,170"
+    },
+    {
+      "tag": "003",
+      "value": "https://www.sudoc.fr/123110521"
+    },
+    {
+      "tag": "004",
+      "value": "20080410"
+    },
+    {
+      "tag": "005",
+      "value": "20250923151913.000"
+    },
+    {
+      "tag": "006",
+      "value": "315552355"
+    },
+    {
+      "tag": "007",
+      "value": "920362201"
+    },
+    {
+      "tag": "008",
+      "value": "Aax3"
+    }
+  ],
+  "datafields": [
+    {
+      "tag": "010",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "978-2-84420-179-9"
+        },
+        {
+          "code": "b",
+          "value": "br."
+        },
+        {
+          "code": "d",
+          "value": "5 EUR"
+        }
+      ]
+    },
+    {
+      "tag": "010",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "2-8442-0179-2"
+        }
+      ]
+    },
+    {
+      "tag": "034",
+      "ind1": " ",
+      "ind2": " ",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "OCoLC"
+        },
+        {
+          "code": "0",
+          "value": "401544129"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": " ",
+      "ind2": " ",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "129788600"
+        },
+        {
+          "code": "9",
+          "value": "sudoc"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FRBNF38911438000000X"
+        },
+        {
+          "code": "z",
+          "value": "FRBNF38911438"
+        }
+      ]
+    },
+    {
+      "tag": "073",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "9782844201799"
+        }
+      ]
+    },
+    {
+      "tag": "100",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "20080410d2002    a  y0frey50      ba"
+        },
+        {
+          "code": "Y",
+          "value": "0#"
+        },
+        {
+          "code": "A",
+          "value": "2002"
+        }
+      ]
+    },
+    {
+      "tag": "101",
+      "ind1": "0",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "fre"
+        },
+        {
+          "code": "2",
+          "value": "639-2"
+        }
+      ]
+    },
+    {
+      "tag": "102",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        }
+      ]
+    },
+    {
+      "tag": "104",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "a"
+        },
+        {
+          "code": "b",
+          "value": "y"
+        },
+        {
+          "code": "c",
+          "value": "y"
+        },
+        {
+          "code": "d",
+          "value": "ba"
+        },
+        {
+          "code": "e",
+          "value": "0"
+        },
+        {
+          "code": "f",
+          "value": "fre"
+        }
+      ]
+    },
+    {
+      "tag": "105",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "y   z   000ay"
+        }
+      ]
+    },
+    {
+      "tag": "106",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "r"
+        }
+      ]
+    },
+    {
+      "tag": "181",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "c",
+          "value": "txt"
+        },
+        {
+          "code": "2",
+          "value": "rdacontent"
+        }
+      ]
+    },
+    {
+      "tag": "181",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "a",
+          "value": "i#"
+        },
+        {
+          "code": "b",
+          "value": "xxxe##"
+        }
+      ]
+    },
+    {
+      "tag": "182",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "c",
+          "value": "n"
+        },
+        {
+          "code": "2",
+          "value": "rdamedia"
+        }
+      ]
+    },
+    {
+      "tag": "182",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "a",
+          "value": "n"
+        }
+      ]
+    },
+    {
+      "tag": "183",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "a",
+          "value": "nga"
+        },
+        {
+          "code": "2",
+          "value": "RDAfrCarrier"
+        }
+      ]
+    },
+    {
+      "tag": "200",
+      "ind1": "1",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Le Père Tire-Bras"
+        },
+        {
+          "code": "f",
+          "value": "Jean-François Chabas"
+        }
+      ]
+    },
+    {
+      "tag": "214",
+      "ind1": "#",
+      "ind2": "0",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "[Paris]"
+        },
+        {
+          "code": "c",
+          "value": "T. Magnier"
+        },
+        {
+          "code": "d",
+          "value": "DL 2002"
+        }
+      ]
+    },
+    {
+      "tag": "215",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "1 volume (46 p.)"
+        },
+        {
+          "code": "d",
+          "value": "15 cm"
+        }
+      ]
+    },
+    {
+      "tag": "225",
+      "ind1": "2",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Petite poche"
+        }
+      ]
+    },
+    {
+      "tag": "300",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "fait partie de la liste officielle 2007, 2013 et 2018 du ministère pour le cycle 2"
+        }
+      ]
+    },
+    {
+      "tag": "305",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Autres tirages : 2006, 2008"
+        }
+      ]
+    },
+    {
+      "tag": "317",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "5",
+          "value": "920362201:86534633X"
+        },
+        {
+          "code": "a",
+          "value": "Fonds CNRLIJE-MSR"
+        }
+      ]
+    },
+    {
+      "tag": "330",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Caché au fond de la rivière, le Père Tire-Bras veille depuis des siècles. Monstre redouté, il dévore les enfants qui s'aventurent à sa portée. Tout le monde le sait. Olivier, lui, n'y croit pas. Pourtant, un beau jour, il se retrouve au fond de la caverne humide, face au Père Tire-Bras... "
+        },
+        {
+          "code": "2",
+          "value": "4è de couverture"
+        }
+      ]
+    },
+    {
+      "tag": "333",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Dès 6ans"
+        }
+      ]
+    },
+    {
+      "tag": "334",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "b",
+          "value": "Prix Sorcières (catégorie première lecture)"
+        },
+        {
+          "code": "c",
+          "value": "2003"
+        }
+      ]
+    },
+    {
+      "tag": "410",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "0",
+          "value": "073604771"
+        },
+        {
+          "code": "t",
+          "value": "Petite poche"
+        },
+        {
+          "code": "x",
+          "value": "1636-7480"
+        }
+      ]
+    },
+    {
+      "tag": "579",
+      "ind1": " ",
+      "ind2": " ",
+      "subFields": [
+        {
+          "code": "1",
+          "value": "0499"
+        },
+        {
+          "code": "3",
+          "value": "218967470"
+        },
+        {
+          "code": "t",
+          "value": "Le Père Tire-Bras"
+        }
+      ]
+    },
+    {
+      "tag": "606",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "02763406X"
+        },
+        {
+          "code": "a",
+          "value": "Monstres"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "606",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "027232700"
+        },
+        {
+          "code": "a",
+          "value": "Écologie"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "606",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "027232506"
+        },
+        {
+          "code": "a",
+          "value": "Pollution de l'eau"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "606",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "050769790"
+        },
+        {
+          "code": "a",
+          "value": "Pollution de l'eau"
+        },
+        {
+          "code": "x",
+          "value": "Lutte contre"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "608",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "077072774"
+        },
+        {
+          "code": "a",
+          "value": "Roman pour la jeunesse"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "700",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "034510877"
+        },
+        {
+          "code": "a",
+          "value": "Chabas"
+        },
+        {
+          "code": "b",
+          "value": "Jean-François"
+        },
+        {
+          "code": "f",
+          "value": "1967-...."
+        },
+        {
+          "code": "c",
+          "value": "romancier"
+        },
+        {
+          "code": "4",
+          "value": "070"
+        }
+      ]
+    },
+    {
+      "tag": "801",
+      "ind1": "#",
+      "ind2": "0",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "BNF"
+        },
+        {
+          "code": "c",
+          "value": "20021113"
+        },
+        {
+          "code": "g",
+          "value": "AFNOR"
+        },
+        {
+          "code": "2",
+          "value": "intermrc"
+        }
+      ]
+    }
+  ],
+  "ppn": "123110521",
+  "deleted": false,
+  "familleDocument": "A",
+  "typeThese": null,
+  "titre": "Le Père Tire-Bras",
+  "auteur": "Jean-François Chabas",
+  "isbn": "978-2-84420-179-9",
+  "ocn": null,
+  "dateModification": "23/09/2025",
+  "rcr": "920362201",
+  "typeDocument": "am"
+}

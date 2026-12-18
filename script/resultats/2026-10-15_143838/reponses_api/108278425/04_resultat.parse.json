@@ -1,0 +1,773 @@
+{
+  "leader": "     cam0 22        450 ",
+  "controlfields": [
+    {
+      "tag": "001",
+      "value": "108278425"
+    },
+    {
+      "tag": "002",
+      "value": "4,5,12,15,18,19,21,24,25,31,36,38,49,51,53,56,60,67,75,82,84,85,102,167,170"
+    },
+    {
+      "tag": "003",
+      "value": "https://www.sudoc.fr/108278425"
+    },
+    {
+      "tag": "004",
+      "value": "20060907"
+    },
+    {
+      "tag": "005",
+      "value": "20250624152707.000"
+    },
+    {
+      "tag": "006",
+      "value": "4064"
+    },
+    {
+      "tag": "007",
+      "value": "930792103"
+    },
+    {
+      "tag": "008",
+      "value": "Aax3"
+    }
+  ],
+  "datafields": [
+    {
+      "tag": "010",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "2-07-050771-8"
+        },
+        {
+          "code": "b",
+          "value": "rel."
+        },
+        {
+          "code": "d",
+          "value": "128 FRF"
+        }
+      ]
+    },
+    {
+      "tag": "010",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "978-2-07-050771-9"
+        },
+        {
+          "code": "b",
+          "value": "1997"
+        }
+      ]
+    },
+    {
+      "tag": "020",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "09804625"
+        }
+      ]
+    },
+    {
+      "tag": "021",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "DL 97-44729 (D4)"
+        }
+      ]
+    },
+    {
+      "tag": "033",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "http://catalogue.bnf.fr/ark:/12148/cb36192256w"
+        },
+        {
+          "code": "2",
+          "value": "BNF"
+        },
+        {
+          "code": "d",
+          "value": "20180530"
+        }
+      ]
+    },
+    {
+      "tag": "034",
+      "ind1": " ",
+      "ind2": " ",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "OCoLC"
+        },
+        {
+          "code": "0",
+          "value": "416923044"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "frBN023155732"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FRBNF361922560000005"
+        },
+        {
+          "code": "z",
+          "value": "FRBNF36192256"
+        },
+        {
+          "code": "d",
+          "value": "20180530"
+        }
+      ]
+    },
+    {
+      "tag": "073",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "9782070507719"
+        }
+      ]
+    },
+    {
+      "tag": "100",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "20060907d1997    a  y0frey50      ba"
+        },
+        {
+          "code": "Y",
+          "value": "0#"
+        },
+        {
+          "code": "A",
+          "value": "1997"
+        }
+      ]
+    },
+    {
+      "tag": "101",
+      "ind1": "0",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "fre"
+        },
+        {
+          "code": "2",
+          "value": "639-2"
+        }
+      ]
+    },
+    {
+      "tag": "102",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        }
+      ]
+    },
+    {
+      "tag": "104",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "a"
+        },
+        {
+          "code": "b",
+          "value": "y"
+        },
+        {
+          "code": "c",
+          "value": "y"
+        },
+        {
+          "code": "d",
+          "value": "ba"
+        },
+        {
+          "code": "e",
+          "value": "0"
+        },
+        {
+          "code": "f",
+          "value": "fre"
+        }
+      ]
+    },
+    {
+      "tag": "105",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "a   z   001zd"
+        }
+      ]
+    },
+    {
+      "tag": "106",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "r"
+        }
+      ]
+    },
+    {
+      "tag": "181",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "c",
+          "value": "txt"
+        },
+        {
+          "code": "2",
+          "value": "rdacontent"
+        }
+      ]
+    },
+    {
+      "tag": "181",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z02"
+        },
+        {
+          "code": "c",
+          "value": "sti"
+        },
+        {
+          "code": "2",
+          "value": "rdacontent"
+        }
+      ]
+    },
+    {
+      "tag": "181",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "a",
+          "value": "i#"
+        },
+        {
+          "code": "b",
+          "value": "xxxe##"
+        }
+      ]
+    },
+    {
+      "tag": "181",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z02"
+        },
+        {
+          "code": "a",
+          "value": "b#"
+        },
+        {
+          "code": "b",
+          "value": "xb2e##"
+        }
+      ]
+    },
+    {
+      "tag": "182",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "6",
+          "value": "z02"
+        },
+        {
+          "code": "c",
+          "value": "n"
+        },
+        {
+          "code": "2",
+          "value": "rdamedia"
+        }
+      ]
+    },
+    {
+      "tag": "182",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "6",
+          "value": "z02"
+        },
+        {
+          "code": "a",
+          "value": "n"
+        }
+      ]
+    },
+    {
+      "tag": "183",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "6",
+          "value": "z02"
+        },
+        {
+          "code": "a",
+          "value": "nga"
+        },
+        {
+          "code": "2",
+          "value": "RDAfrCarrier"
+        }
+      ]
+    },
+    {
+      "tag": "200",
+      "ind1": "1",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "365 contes des pourquoi et des comment"
+        },
+        {
+          "code": "f",
+          "value": "Muriel Bloch"
+        },
+        {
+          "code": "g",
+          "value": "Images de William Wilson"
+        }
+      ]
+    },
+    {
+      "tag": "214",
+      "ind1": "#",
+      "ind2": "0",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Paris"
+        },
+        {
+          "code": "c",
+          "value": "Gallimard Jeunesse"
+        },
+        {
+          "code": "d",
+          "value": "1997"
+        }
+      ]
+    },
+    {
+      "tag": "215",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "1 vol. (non paginé [ca 365] p.)"
+        },
+        {
+          "code": "c",
+          "value": "ill. en coul., couv. ill. en coul."
+        },
+        {
+          "code": "d",
+          "value": "23 cm"
+        }
+      ]
+    },
+    {
+      "tag": "225",
+      "ind1": "0",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Giboulées"
+        }
+      ]
+    },
+    {
+      "tag": "300",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Réimpressions successives sans modifications"
+        }
+      ]
+    },
+    {
+      "tag": "305",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Retirage : 2000, 2007, 2011"
+        }
+      ]
+    },
+    {
+      "tag": "320",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Index"
+        }
+      ]
+    },
+    {
+      "tag": "330",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Recueil de contes étiologiques. Dis-moi pourquoi on meurt, pourquoi le soleil se couche, pourquoi les poissons vivent dans l'eau... 365 contes nés d'interrogations graves ou saugrenues pour affronter le flot des questions enfantines et accompagner une réflexion philosophique avec les plus jeunes."
+        }
+      ]
+    },
+    {
+      "tag": "410",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "0",
+          "value": "199710406"
+        },
+        {
+          "code": "t",
+          "value": "Giboulées"
+        },
+        {
+          "code": "f",
+          "value": "sous la direction de Colline Faure-Poirée et Hélène Quinquin"
+        },
+        {
+          "code": "d",
+          "value": "1993"
+        },
+        {
+          "code": "c",
+          "value": "Paris"
+        },
+        {
+          "code": "n",
+          "value": "Gallimard Jeunesse"
+        }
+      ]
+    },
+    {
+      "tag": "517",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Trois cent soixante-cinq contes des pourquoi et des comment"
+        }
+      ]
+    },
+    {
+      "tag": "579",
+      "ind1": " ",
+      "ind2": " ",
+      "subFields": [
+        {
+          "code": "1",
+          "value": "0499"
+        },
+        {
+          "code": "3",
+          "value": "211959278"
+        },
+        {
+          "code": "t",
+          "value": "365 contes des pourquoi et des comment"
+        }
+      ]
+    },
+    {
+      "tag": "606",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "050594672"
+        },
+        {
+          "code": "a",
+          "value": "Questions et réponses"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "608",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "190453818"
+        },
+        {
+          "code": "a",
+          "value": "Contes étiologiques"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "608",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "027321142"
+        },
+        {
+          "code": "a",
+          "value": "Livres illustrés pour enfants"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "676",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "800"
+        }
+      ]
+    },
+    {
+      "tag": "700",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "028296125"
+        },
+        {
+          "code": "a",
+          "value": "Bloch"
+        },
+        {
+          "code": "b",
+          "value": "Muriel"
+        },
+        {
+          "code": "f",
+          "value": "1954-...."
+        },
+        {
+          "code": "c",
+          "value": "autrice et traductrice"
+        },
+        {
+          "code": "4",
+          "value": "070"
+        }
+      ]
+    },
+    {
+      "tag": "702",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "052475018"
+        },
+        {
+          "code": "a",
+          "value": "Wilson"
+        },
+        {
+          "code": "b",
+          "value": "William"
+        },
+        {
+          "code": "f",
+          "value": "1952-...."
+        },
+        {
+          "code": "4",
+          "value": "440"
+        }
+      ]
+    },
+    {
+      "tag": "801",
+      "ind1": "#",
+      "ind2": "3",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "Abes"
+        },
+        {
+          "code": "c",
+          "value": "20250624"
+        },
+        {
+          "code": "g",
+          "value": "AFNOR"
+        }
+      ]
+    },
+    {
+      "tag": "801",
+      "ind1": "#",
+      "ind2": "3",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "BN"
+        },
+        {
+          "code": "c",
+          "value": "20000911"
+        },
+        {
+          "code": "g",
+          "value": "AFNOR"
+        }
+      ]
+    }
+  ],
+  "ppn": "108278425",
+  "deleted": false,
+  "familleDocument": "A",
+  "typeThese": null,
+  "titre": "365 contes des pourquoi et des comment",
+  "auteur": "Muriel Bloch",
+  "isbn": "2-07-050771-8",
+  "ocn": null,
+  "dateModification": "24/06/2025",
+  "rcr": "930792103",
+  "typeDocument": "am"
+}

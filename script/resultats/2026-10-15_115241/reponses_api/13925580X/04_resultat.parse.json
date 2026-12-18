@@ -1,0 +1,584 @@
+{
+  "leader": "     cam0 22        450 ",
+  "controlfields": [
+    {
+      "tag": "001",
+      "value": "13925580X"
+    },
+    {
+      "tag": "002",
+      "value": "12,15,16,24,27,36,51,60,63,102"
+    },
+    {
+      "tag": "003",
+      "value": "https://www.sudoc.fr/13925580X"
+    },
+    {
+      "tag": "004",
+      "value": "20091215"
+    },
+    {
+      "tag": "005",
+      "value": "20220128160038.000"
+    },
+    {
+      "tag": "006",
+      "value": "751162313"
+    },
+    {
+      "tag": "007",
+      "value": "505022202"
+    },
+    {
+      "tag": "008",
+      "value": "Aax3"
+    }
+  ],
+  "datafields": [
+    {
+      "tag": "010",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "z",
+          "value": "2-09-103149-1"
+        }
+      ]
+    },
+    {
+      "tag": "020",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "09332655"
+        }
+      ]
+    },
+    {
+      "tag": "033",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "http://catalogue.bnf.fr/ark:/12148/cb35581714f"
+        },
+        {
+          "code": "2",
+          "value": "BNF"
+        },
+        {
+          "code": "d",
+          "value": "20180530"
+        }
+      ]
+    },
+    {
+      "tag": "034",
+      "ind1": " ",
+      "ind2": " ",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "OCoLC"
+        },
+        {
+          "code": "0",
+          "value": "463739524"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FRBNF355817140000003"
+        },
+        {
+          "code": "z",
+          "value": "FRBNF35581714"
+        },
+        {
+          "code": "d",
+          "value": "20180530"
+        }
+      ]
+    },
+    {
+      "tag": "035",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "frBN015406188"
+        }
+      ]
+    },
+    {
+      "tag": "073",
+      "ind1": "#",
+      "ind2": "0",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "9782091031491"
+        }
+      ]
+    },
+    {
+      "tag": "100",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "20091215h19921992m  y0frey50      ba"
+        },
+        {
+          "code": "Y",
+          "value": "0#"
+        },
+        {
+          "code": "A",
+          "value": "1992"
+        },
+        {
+          "code": "F",
+          "value": "1992"
+        }
+      ]
+    },
+    {
+      "tag": "101",
+      "ind1": "0",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "fre"
+        },
+        {
+          "code": "2",
+          "value": "639-2"
+        }
+      ]
+    },
+    {
+      "tag": "102",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        }
+      ]
+    },
+    {
+      "tag": "104",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "m"
+        },
+        {
+          "code": "b",
+          "value": "y"
+        },
+        {
+          "code": "c",
+          "value": "y"
+        },
+        {
+          "code": "d",
+          "value": "ba"
+        },
+        {
+          "code": "e",
+          "value": "0"
+        },
+        {
+          "code": "f",
+          "value": "fre"
+        }
+      ]
+    },
+    {
+      "tag": "105",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "a   z   000yy"
+        }
+      ]
+    },
+    {
+      "tag": "106",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "r"
+        }
+      ]
+    },
+    {
+      "tag": "181",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "c",
+          "value": "txt"
+        },
+        {
+          "code": "2",
+          "value": "rdacontent"
+        }
+      ]
+    },
+    {
+      "tag": "181",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "a",
+          "value": "i#"
+        },
+        {
+          "code": "b",
+          "value": "xxxe##"
+        }
+      ]
+    },
+    {
+      "tag": "182",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "c",
+          "value": "n"
+        },
+        {
+          "code": "2",
+          "value": "rdamedia"
+        }
+      ]
+    },
+    {
+      "tag": "182",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "a",
+          "value": "n"
+        }
+      ]
+    },
+    {
+      "tag": "183",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "a",
+          "value": "nga"
+        },
+        {
+          "code": "2",
+          "value": "RDAfrCarrier"
+        }
+      ]
+    },
+    {
+      "tag": "200",
+      "ind1": "1",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Objet, auteur, spectateur"
+        },
+        {
+          "code": "f",
+          "value": "P. Dufayet"
+        }
+      ]
+    },
+    {
+      "tag": "210",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "[Paris]"
+        },
+        {
+          "code": "c",
+          "value": "Nathan"
+        },
+        {
+          "code": "d",
+          "value": "1992, cop. 1992"
+        },
+        {
+          "code": "e",
+          "value": "27-Evreux"
+        },
+        {
+          "code": "g",
+          "value": "Impr. Kapp-Lahure-Jombart"
+        }
+      ]
+    },
+    {
+      "tag": "215",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "1 vol. (14 p.-24 f. de pl.)"
+        },
+        {
+          "code": "c",
+          "value": "ill. en coul., couv. ill. en coul."
+        },
+        {
+          "code": "d",
+          "value": "29 cm"
+        }
+      ]
+    },
+    {
+      "tag": "225",
+      "ind1": "1",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Des peintres à l'école."
+        },
+        {
+          "code": "v",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "tag": "317",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "5",
+          "value": "452342208:523917945"
+        },
+        {
+          "code": "a",
+          "value": "Fonds de conservation ESPE CVL"
+        }
+      ]
+    },
+    {
+      "tag": "461",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "t",
+          "value": "Des peintres à l'école."
+        },
+        {
+          "code": "v",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "tag": "606",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "028701844"
+        },
+        {
+          "code": "a",
+          "value": "Objet (esthétique)"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "606",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "027269302"
+        },
+        {
+          "code": "a",
+          "value": "Art"
+        },
+        {
+          "code": "3",
+          "value": "027790649"
+        },
+        {
+          "code": "x",
+          "value": "Étude et enseignement (primaire)"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "686",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "70"
+        },
+        {
+          "code": "2",
+          "value": "Cadre de classement de la Bibliographie nationale française"
+        }
+      ]
+    },
+    {
+      "tag": "700",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "026841495"
+        },
+        {
+          "code": "a",
+          "value": "Dufayet"
+        },
+        {
+          "code": "b",
+          "value": "Pierre"
+        },
+        {
+          "code": "4",
+          "value": "070"
+        }
+      ]
+    },
+    {
+      "tag": "801",
+      "ind1": "#",
+      "ind2": "3",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "Abes"
+        },
+        {
+          "code": "c",
+          "value": "20220128"
+        },
+        {
+          "code": "g",
+          "value": "AFNOR"
+        }
+      ]
+    },
+    {
+      "tag": "801",
+      "ind1": "#",
+      "ind2": "0",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "BNF"
+        },
+        {
+          "code": "c",
+          "value": "19930716"
+        },
+        {
+          "code": "g",
+          "value": "AFNOR"
+        },
+        {
+          "code": "2",
+          "value": "intermrc"
+        }
+      ]
+    }
+  ],
+  "ppn": "13925580X",
+  "deleted": false,
+  "familleDocument": "A",
+  "typeThese": null,
+  "titre": "Objet, auteur, spectateur",
+  "auteur": "P. Dufayet",
+  "isbn": null,
+  "ocn": null,
+  "dateModification": "28/01/2022",
+  "rcr": "505022202",
+  "typeDocument": "am"
+}

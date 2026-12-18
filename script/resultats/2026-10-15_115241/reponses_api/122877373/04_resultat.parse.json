@@ -1,0 +1,784 @@
+{
+  "leader": "     cam0 22        450 ",
+  "controlfields": [
+    {
+      "tag": "001",
+      "value": "122877373"
+    },
+    {
+      "tag": "002",
+      "value": "15,16,27,36,45,51,60,63,75,84,170"
+    },
+    {
+      "tag": "003",
+      "value": "https://www.sudoc.fr/122877373"
+    },
+    {
+      "tag": "004",
+      "value": "20080403"
+    },
+    {
+      "tag": "005",
+      "value": "20220701201721.000"
+    },
+    {
+      "tag": "006",
+      "value": "751172303"
+    },
+    {
+      "tag": "007",
+      "value": "384212103"
+    },
+    {
+      "tag": "008",
+      "value": "Aax3"
+    }
+  ],
+  "datafields": [
+    {
+      "tag": "010",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "z",
+          "value": "2-09-103164-1"
+        },
+        {
+          "code": "b",
+          "value": "sous pochette"
+        }
+      ]
+    },
+    {
+      "tag": "034",
+      "ind1": " ",
+      "ind2": " ",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "OCoLC"
+        },
+        {
+          "code": "0",
+          "value": "493807530"
+        }
+      ]
+    },
+    {
+      "tag": "073",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "9782091031644"
+        }
+      ]
+    },
+    {
+      "tag": "100",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "20080403d1992    m  y0frey50      ba"
+        },
+        {
+          "code": "Y",
+          "value": "0#"
+        },
+        {
+          "code": "A",
+          "value": "1992"
+        }
+      ]
+    },
+    {
+      "tag": "101",
+      "ind1": "0",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "fre"
+        },
+        {
+          "code": "2",
+          "value": "639-2"
+        }
+      ]
+    },
+    {
+      "tag": "102",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        }
+      ]
+    },
+    {
+      "tag": "104",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "m"
+        },
+        {
+          "code": "b",
+          "value": "y"
+        },
+        {
+          "code": "c",
+          "value": "y"
+        },
+        {
+          "code": "d",
+          "value": "ba"
+        },
+        {
+          "code": "e",
+          "value": "0"
+        },
+        {
+          "code": "f",
+          "value": "fre"
+        }
+      ]
+    },
+    {
+      "tag": "105",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "a   z   000yy"
+        }
+      ]
+    },
+    {
+      "tag": "106",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "r"
+        }
+      ]
+    },
+    {
+      "tag": "181",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "c",
+          "value": "txt"
+        },
+        {
+          "code": "2",
+          "value": "rdacontent"
+        }
+      ]
+    },
+    {
+      "tag": "181",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z02"
+        },
+        {
+          "code": "c",
+          "value": "sti"
+        },
+        {
+          "code": "2",
+          "value": "rdacontent"
+        }
+      ]
+    },
+    {
+      "tag": "181",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "a",
+          "value": "i#"
+        },
+        {
+          "code": "b",
+          "value": "xxxe##"
+        }
+      ]
+    },
+    {
+      "tag": "181",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z02"
+        },
+        {
+          "code": "a",
+          "value": "b#"
+        },
+        {
+          "code": "b",
+          "value": "xb2e##"
+        }
+      ]
+    },
+    {
+      "tag": "182",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "6",
+          "value": "z02"
+        },
+        {
+          "code": "c",
+          "value": "n"
+        },
+        {
+          "code": "2",
+          "value": "rdamedia"
+        }
+      ]
+    },
+    {
+      "tag": "182",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "6",
+          "value": "z02"
+        },
+        {
+          "code": "a",
+          "value": "n"
+        }
+      ]
+    },
+    {
+      "tag": "183",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "6",
+          "value": "z01"
+        },
+        {
+          "code": "6",
+          "value": "z02"
+        },
+        {
+          "code": "a",
+          "value": "nga"
+        },
+        {
+          "code": "2",
+          "value": "RDAfrCarrier"
+        }
+      ]
+    },
+    {
+      "tag": "200",
+      "ind1": "1",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Collages et complicité"
+        },
+        {
+          "code": "f",
+          "value": "P. Dufayet"
+        }
+      ]
+    },
+    {
+      "tag": "210",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Paris"
+        },
+        {
+          "code": "c",
+          "value": "Nathan"
+        },
+        {
+          "code": "d",
+          "value": "impr. 1992"
+        },
+        {
+          "code": "e",
+          "value": "85-Luçon"
+        },
+        {
+          "code": "g",
+          "value": "Impr. Pollina"
+        }
+      ]
+    },
+    {
+      "tag": "215",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "1 vol. (15 p.-24 f. de pl. en coul.)"
+        },
+        {
+          "code": "c",
+          "value": "couv. ill. en coul."
+        },
+        {
+          "code": "d",
+          "value": "31 cm"
+        }
+      ]
+    },
+    {
+      "tag": "225",
+      "ind1": "1",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "Des peintres à l'école"
+        },
+        {
+          "code": "v",
+          "value": "4"
+        }
+      ]
+    },
+    {
+      "tag": "317",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "5",
+          "value": "452342208:523921020"
+        },
+        {
+          "code": "a",
+          "value": "Fonds de conservation ESPE CVL"
+        }
+      ]
+    },
+    {
+      "tag": "359",
+      "ind1": "2",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "v",
+          "value": "Reproductions"
+        },
+        {
+          "code": "p",
+          "value": "1"
+        },
+        {
+          "code": "b",
+          "value": "La tristesse du roi / Henri Matisse"
+        },
+        {
+          "code": "p",
+          "value": "2"
+        },
+        {
+          "code": "b",
+          "value": "Album 1969 / Saül Steinberg"
+        },
+        {
+          "code": "p",
+          "value": "3"
+        },
+        {
+          "code": "b",
+          "value": "Small heart pinting n°21 / Jim Dine"
+        },
+        {
+          "code": "p",
+          "value": "4"
+        },
+        {
+          "code": "b",
+          "value": "Feuille de musique et guitare / Pablo Picasso"
+        },
+        {
+          "code": "p",
+          "value": "5"
+        },
+        {
+          "code": "b",
+          "value": "Reliure pour Dieudonné, Tête de Pierre Jandon / Sonia Delaunay"
+        },
+        {
+          "code": "p",
+          "value": "6"
+        },
+        {
+          "code": "b",
+          "value": "Reliure pour Dieudonné, Tête de Pierre Jandon / Sonia Delaunay"
+        },
+        {
+          "code": "p",
+          "value": "7"
+        },
+        {
+          "code": "b",
+          "value": "Soudain l'été dernier / Martial Raysse"
+        },
+        {
+          "code": "p",
+          "value": "8"
+        },
+        {
+          "code": "b",
+          "value": "La mandoline, l'oeillet et le bambou / Guillaume Apollinaire"
+        },
+        {
+          "code": "p",
+          "value": "9"
+        },
+        {
+          "code": "b",
+          "value": "Le verre / Pablo Picasso"
+        },
+        {
+          "code": "p",
+          "value": "10"
+        },
+        {
+          "code": "b",
+          "value": "Collage vers 1920 / Youri-George Annenkoff"
+        },
+        {
+          "code": "p",
+          "value": "11"
+        },
+        {
+          "code": "b",
+          "value": "Too tired to love = Trop fatigué pour aimer / Claes Oldenbourg"
+        },
+        {
+          "code": "p",
+          "value": "12"
+        },
+        {
+          "code": "b",
+          "value": "Hommage à Kandinsky / Jean Tinguely"
+        },
+        {
+          "code": "p",
+          "value": "13"
+        },
+        {
+          "code": "b",
+          "value": "Sans titre (études pour MétaKandinsky) / Jean Tinguely"
+        },
+        {
+          "code": "p",
+          "value": "14"
+        },
+        {
+          "code": "b",
+          "value": "Sans titre / Jean Tinguely"
+        },
+        {
+          "code": "p",
+          "value": "15"
+        },
+        {
+          "code": "b",
+          "value": "Tabac-rat (Danse de Saint-Guy) / Francis Picabia"
+        },
+        {
+          "code": "p",
+          "value": "16"
+        },
+        {
+          "code": "b",
+          "value": "Situation CXXXIX (D222) / Jean Dubuffet"
+        },
+        {
+          "code": "p",
+          "value": "17"
+        },
+        {
+          "code": "b",
+          "value": "Collage vers 1915 / Hans Arp"
+        },
+        {
+          "code": "p",
+          "value": "18"
+        },
+        {
+          "code": "b",
+          "value": "Toile peinte en bleu / Martine Diemer"
+        },
+        {
+          "code": "p",
+          "value": "19"
+        },
+        {
+          "code": "b",
+          "value": "Nature morte sur table / Georges Braque"
+        },
+        {
+          "code": "p",
+          "value": "20"
+        },
+        {
+          "code": "b",
+          "value": "Parzeczew II / Franck Stella"
+        },
+        {
+          "code": "p",
+          "value": "21"
+        },
+        {
+          "code": "b",
+          "value": "T.V. / Tony Cragg"
+        },
+        {
+          "code": "p",
+          "value": "22"
+        },
+        {
+          "code": "b",
+          "value": "Assemblage avec cartes et roues dentelées / Youri-George Annenkoff"
+        },
+        {
+          "code": "p",
+          "value": "23"
+        },
+        {
+          "code": "b",
+          "value": "Peinture-objet / Joan Miro"
+        },
+        {
+          "code": "p",
+          "value": "24"
+        },
+        {
+          "code": "b",
+          "value": "La face à mains / Jacques Prévert"
+        }
+      ]
+    },
+    {
+      "tag": "461",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "t",
+          "value": "Des peintres à l'école"
+        },
+        {
+          "code": "v",
+          "value": "4"
+        }
+      ]
+    },
+    {
+      "tag": "606",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "027269302"
+        },
+        {
+          "code": "a",
+          "value": "Art"
+        },
+        {
+          "code": "3",
+          "value": "027790649"
+        },
+        {
+          "code": "x",
+          "value": "Étude et enseignement (primaire)"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "606",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "027454819"
+        },
+        {
+          "code": "a",
+          "value": "Collage (art)"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "606",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "129915971"
+        },
+        {
+          "code": "a",
+          "value": "Montage (esthétique)"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "606",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "02756438X"
+        },
+        {
+          "code": "a",
+          "value": "Assemblage (art)"
+        },
+        {
+          "code": "2",
+          "value": "rameau"
+        }
+      ]
+    },
+    {
+      "tag": "686",
+      "ind1": "#",
+      "ind2": "#",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "70"
+        },
+        {
+          "code": "2",
+          "value": "Cadre de classement de la Bibliographie nationale française"
+        }
+      ]
+    },
+    {
+      "tag": "700",
+      "ind1": "#",
+      "ind2": "1",
+      "subFields": [
+        {
+          "code": "3",
+          "value": "026841495"
+        },
+        {
+          "code": "a",
+          "value": "Dufayet"
+        },
+        {
+          "code": "b",
+          "value": "Pierre"
+        },
+        {
+          "code": "4",
+          "value": "070"
+        }
+      ]
+    },
+    {
+      "tag": "801",
+      "ind1": "#",
+      "ind2": "3",
+      "subFields": [
+        {
+          "code": "a",
+          "value": "FR"
+        },
+        {
+          "code": "b",
+          "value": "Abes"
+        },
+        {
+          "code": "c",
+          "value": "20220701"
+        },
+        {
+          "code": "g",
+          "value": "AFNOR"
+        }
+      ]
+    }
+  ],
+  "ppn": "122877373",
+  "deleted": false,
+  "familleDocument": "A",
+  "typeThese": null,
+  "titre": "Collages et complicité",
+  "auteur": "P. Dufayet",
+  "isbn": null,
+  "ocn": null,
+  "dateModification": "01/07/2022",
+  "rcr": "384212103",
+  "typeDocument": "am"
+}
